@@ -1,26 +1,36 @@
 <p align="right"><a href="./README.md">EN</a> · <strong>RU</strong></p>
 
-<h1 align="center">He3HaukaX</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=800&amp;size=46&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=70&amp;lines=He3HaukaX" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=800&amp;size=46&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=70&amp;lines=He3HaukaX" alt="He3HaukaX" />
+  </picture>
+</h1>
 <p align="center">
   <strong>Java-разработчик · Плагины и серверные ядра Minecraft</strong><br />
   5 лет с Java · 1 год с Python
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2-150%2B-FDBE00?style=for-the-badge&amp;labelColor=202731" alt="150+ Плагинов" />
-  <img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82%D0%BE%D0%B2-7%2B-FDBE00?style=for-the-badge&amp;labelColor=202731" alt="7+ Сайтов" />
-  <img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-10%2B-FDBE00?style=for-the-badge&amp;labelColor=202731" alt="10+ Приложений" />
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=150%2B+%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2&amp;background=202731" alt="150+ плагинов" />
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=7%2B+%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2&amp;background=202731" alt="7+ сайтов" />
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=10%2B+%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9&amp;background=202731" alt="10+ приложений" />
 </p>
 
 <p align="center">
-  <strong>15 015+ скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a>)
+  <strong>15 915+ скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)
 </p>
 
 <p align="center">
-  <a href="https://t.me/he3haukaX"><strong>Обсудить проект</strong></a> · <a href="https://t.me/hplugin">Релизы hPlugin</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">Репозитории</a>
+  <a href="https://t.me/he3haukaX"><strong>Обсудить проект</strong></a> · <a href="https://t.me/hplugin">Релизы hPlugin</a>
 </p>
 
-## Избранные проекты
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B" alt="Избранные проекты" />
+  </picture>
+</h2>
 
 Разрабатываю плагины, сайты и приложения. Для Minecraft создал в том числе закрытый форк **Leaf**. Работал с сервером с онлайном **около 500 игроков**, сейчас помогаю проектам на **100–200 игроков**.
 
@@ -57,7 +67,12 @@
   </tr>
 </table>
 
-## Стек технологий
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A1%D1%82%D0%B5%D0%BA+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A1%D1%82%D0%B5%D0%BA+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9" alt="Стек технологий" />
+  </picture>
+</h2>
 
 | Направление | Технологии |
 | :--- | :--- |
@@ -82,7 +97,12 @@
 
 </details>
 
-## Разработка на заказ
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0+%D0%BD%D0%B0+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0+%D0%BD%D0%B0+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7" alt="Разработка на заказ" />
+  </picture>
+</h2>
 
 Создаю игровые механики, связываю плагины с внешними сервисами и оптимизирую серверы. Для оценки проекта пришлите версию Minecraft, название ядра и коротко опишите, как должна работать механика.
 

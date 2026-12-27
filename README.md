@@ -1,26 +1,36 @@
 <p align="right"><strong>EN</strong> · <a href="./README_RU.md">RU</a></p>
 
-<h1 align="center">He3HaukaX</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=800&amp;size=46&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=70&amp;lines=He3HaukaX" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=800&amp;size=46&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=70&amp;lines=He3HaukaX" alt="He3HaukaX" />
+  </picture>
+</h1>
 <p align="center">
   <strong>Java developer · Minecraft plugins & server software</strong><br />
   5 years of Java · 1 year of Python
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Plugins-150%2B-FDBE00?style=for-the-badge&amp;labelColor=202731" alt="150+ Plugins" />
-  <img src="https://img.shields.io/badge/Websites-7%2B-FDBE00?style=for-the-badge&amp;labelColor=202731" alt="7+ Websites" />
-  <img src="https://img.shields.io/badge/Applications-10%2B-FDBE00?style=for-the-badge&amp;labelColor=202731" alt="10+ Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=150%2B+plugins&amp;background=202731" alt="150+ plugins" />
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=7%2B+websites&amp;background=202731" alt="7+ websites" />
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=10%2B+applications&amp;background=202731" alt="10+ applications" />
 </p>
 
 <p align="center">
-  <strong>15,015+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a>)
+  <strong>15,915+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)
 </p>
 
 <p align="center">
-  <a href="https://t.me/he3haukaX"><strong>Discuss a project</strong></a> · <a href="https://t.me/hplugin">hPlugin releases</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">Repositories</a>
+  <a href="https://t.me/he3haukaX"><strong>Discuss a project</strong></a> · <a href="https://t.me/hplugin">hPlugin releases</a>
 </p>
 
-## Selected projects
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Selected+projects" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Selected+projects" alt="Selected projects" />
+  </picture>
+</h2>
 
 I build Minecraft plugins, websites and applications. I’ve worked on a server with **around 500 concurrent players** and now build for communities with **100–200 players online**. My server work includes a private fork of **Leaf**.
 
@@ -57,7 +67,12 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
   </tr>
 </table>
 
-## Technology stack
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" alt="Technology stack" />
+  </picture>
+</h2>
 
 | Area | Technologies |
 | :--- | :--- |
@@ -82,7 +97,12 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 
 </details>
 
-## Custom development
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Custom+development" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Custom+development" alt="Custom development" />
+  </picture>
+</h2>
 
 I build custom mechanics, connect plugins to external services and optimize existing servers. Send me your server version, platform and a short description of what players should be able to do.
 
