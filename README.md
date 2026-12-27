@@ -1,11 +1,8 @@
 <p align="right"><strong>EN</strong> · <a href="./README_RU.md">RU</a></p>
 
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=800&amp;size=46&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=70&amp;lines=He3HaukaX" />
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=800&amp;size=46&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=70&amp;lines=He3HaukaX" alt="He3HaukaX" />
-  </picture>
-</h1>
+<p align="center">
+  <img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+</p>
 <p align="center">
   <strong>Java developer · Minecraft plugins & server software</strong><br />
   5 years of Java · 1 year of Python
@@ -17,9 +14,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=10%2B+applications&amp;background=202731" alt="10+ applications" />
 </p>
 
+<!-- metrics -->
 <p align="center">
-  <strong>15,915+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)
+  <strong>15,915+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong>67</strong> published resources · <strong>162</strong> reviews · ★ <strong>4.88/5</strong> from <strong>154</strong> ratings
 </p>
+<!-- /metrics -->
 
 <p align="center">
   <a href="https://t.me/he3haukaX"><strong>Discuss a project</strong></a> · <a href="https://t.me/hplugin">hPlugin releases</a>
@@ -67,12 +67,60 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+  <br /><sub>In-game screenshots and plugin features. Select a GIF to open its gallery on Modrinth.</sub>
+</p>
+
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" alt="Download history" />
+  </picture>
+</h2>
+
+<!-- graph -->
+<img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/downloads.png" width="100%" alt="Total downloads over the last 30 days" />
+
+<sub>Each resource is counted once across platforms by name. Plugin reviews and ratings come from SpigotMC.ru and SpigotMC.org.</sub>
+<!-- /graph -->
+
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" />
+    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" alt="Latest releases" />
+  </picture>
+</h2>
+
+<!-- releases -->
+<table>
+  <tr><th width="20%">Date</th><th width="35%">Project</th><th width="25%">Version</th><th width="20%">Platform</th></tr>
+  <tr><td>27 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.1"><code>v0.9.1</code></a></td><td>GitHub</td></tr>
+  <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
+  <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
+  <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.4"><code>v1.3.0-beta.4</code></a></td><td>GitHub</td></tr>
+  <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.43"><code>1.4.43</code></a></td><td>GitHub</td></tr>
+</table>
+<!-- /releases -->
+
 <h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" />
     <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" alt="Technology stack" />
   </picture>
 </h2>
+
+<p align="center">
+  <img height="42" src="https://skillicons.dev/icons?i=java,py,rust,cpp,cs,ts,js,go&amp;theme=dark" alt="Java, Python, Rust, C++, C#, TypeScript, JavaScript, Go" /><br />
+  <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
+</p>
+
+**Minecraft** · Paper, Folia, Spigot, Bukkit, Leaf, Fabric<br />
+**Proxies** · Velocity, BungeeCord, Waterfall, NullCordX
+
+<details>
+<summary><strong>Full stack by category</strong></summary>
 
 | Area | Technologies |
 | :--- | :--- |
@@ -82,12 +130,6 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 | Proxies | `Velocity` · `BungeeCord` · `Waterfall` · `NullCordX` |
 | Databases | `MySQL` · `MariaDB` · `PostgreSQL` · `SQL Server` · `SQLite` · `H2` · `HSQLDB` |
 | Web & bots | `Node.js` · `WebSocket` · `aiohttp` · `aiogram` · `Mineflayer` |
-
-<details>
-<summary><strong>More technologies and tools</strong></summary>
-
-| Area | Technologies |
-| :--- | :--- |
 | Minecraft internals | `NMS` · `CraftBukkit` · `Netty` · `NBT` · `Mixin` |
 | APIs & integrations | `Adventure` · `MiniMessage` · `PlaceholderAPI` · `LuckPerms` · `WorldEdit` · `WorldGuard` · `ViaVersion` |
 | Data access & caching | `JDBC` · `HikariCP` · `Redis` · `Lettuce` · `Caffeine` |
@@ -107,3 +149,5 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 I build custom mechanics, connect plugins to external services and optimize existing servers. Send me your server version, platform and a short description of what players should be able to do.
 
 **[Message me on Telegram ↗](https://t.me/he3haukaX)**
+
+<p align="right"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Profile+views&amp;color=885100&amp;style=flat-square" alt="Profile views" /></p>
