@@ -17,8 +17,32 @@
 <!-- metrics -->
 <p align="center">
   <strong>15,920+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
-  <strong>67</strong> published resources · <strong>162</strong> reviews · ★ <strong>4.88/5</strong> from <strong>154</strong> ratings
+  <strong>67</strong> published resources · <strong>162</strong> reviews · ★ <strong>4.9/5</strong> from <strong>154</strong> ratings
 </p>
+
+<table align="center">
+  <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=Latest+ratings" alt="Latest ratings" /></th></tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/#review-657984-1632755">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>AllFiRE0 · SpigotMC.org · 29 Oct 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-656422-2355141">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>ElMelas · SpigotMC.org · 28 Oct 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6297">WorldGuardFork</a></strong> · ⭐ <strong>4/5</strong><br />
+      <sub>gdfgdgsd · SpigotMC.ru · 24 Oct 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6294">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>BrickX · SpigotMC.ru · 22 Oct 2026</sub>
+    </td>
+  </tr>
+</table>
 <!-- /metrics -->
 
 <p align="center">
@@ -81,7 +105,7 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 </h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/1b14dba26c3bb28a67b73a93ca57cd8c707ed13d/data/downloads.png" width="100%" alt="Total downloads over the last 30 days" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/11b6bdaf5bce3a1dd2c352a95a38ca9d344fe68e/data/downloads.png" width="100%" alt="Total downloads over the last 30 days" />
 
 <sub>Each resource is counted once across platforms by name. Plugin reviews and ratings come from SpigotMC.ru and SpigotMC.org.</sub>
 <!-- /graph -->
@@ -99,8 +123,8 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
   <tr><td>27 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.1"><code>v0.9.1</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
-  <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.4"><code>v1.3.0-beta.4</code></a></td><td>GitHub</td></tr>
-  <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.43"><code>1.4.43</code></a></td><td>GitHub</td></tr>
+  <tr><td>20 Dec 2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>20 Dec 2026</td><td><strong>ToolRiseVPN Extensions</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/tag/v1.1.0"><code>v1.1.0</code></a></td><td>GitHub</td></tr>
 </table>
 <!-- /releases -->
 
