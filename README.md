@@ -1,4 +1,4 @@
-<p align="right"><strong>EN</strong> · <a href="./README_RU.md">RU</a></p>
+<p align="center" dir="ltr"><strong>English</strong> · <a href="./README_RU.md">Русский</a> · <a href="./README_AR.md">العربية</a> · <a href="./README_ES.md">Español</a> · <a href="./README_ZH.md">中文</a> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
   <img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
@@ -16,30 +16,30 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong>15,920+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
-  <strong>67</strong> published resources · <strong>162</strong> reviews · ★ <strong>4.9/5</strong> from <strong>154</strong> ratings
+  <strong><span dir="ltr">15,920+</span> downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  Published resources <strong dir="ltr">67</strong> · Reviews <strong dir="ltr">162</strong> · Ratings <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4.9/5</strong>
 </p>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=Latest+ratings" alt="Latest ratings" /></th></tr>
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <strong><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/#review-657984-1632755">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>AllFiRE0 · SpigotMC.org · 29 Oct 2026</sub>
+      <sub>AllFiRE0 · SpigotMC.org · 29 Oct 2026</sub><p dir="auto">Cool fork!<br />I hope the plugin will be updated and won&#x27;t carry over bugs from WG<br />Please add the ability to output messages to different text windows,…</p><details><summary>Read in full</summary><p dir="auto">for example by default it&#x27;s text in chat,<br />&quot;key: actionbar! &amp;ftext&quot; text in the actionbar,<br />&quot;key: title! &amp;ftitle text\n&amp;fsubtitle text&quot;<br />Also, a configurable delay for the deny-message to prevent spam when trying to break someone else&#x27;s block and the like<br />Thanks!</p></details>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-656422-2355141">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>ElMelas · SpigotMC.org · 28 Oct 2026</sub>
+      <sub>ElMelas · SpigotMC.org · 28 Oct 2026</sub><p dir="auto">Very good plugin, 10/10, good idea an it works perfect.<br />The dev is so nice :) Thanks so muuch</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6297">WorldGuardFork</a></strong> · ⭐ <strong>4/5</strong><br />
-      <sub>gdfgdgsd · SpigotMC.ru · 24 Oct 2026</sub>
+      <sub>gdfgdgsd · SpigotMC.ru · 24 Oct 2026</sub><p dir="auto">ИИ-Агент &quot;Незнайка&quot; очень хорошо справляется со своей задачей.<br />Пока админы не засрали его запросами &quot;нарисуй какашку в 4к&quot;.</p>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6294">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>BrickX · SpigotMC.ru · 22 Oct 2026</sub>
+      <sub>BrickX · SpigotMC.ru · 22 Oct 2026</sub><p dir="auto">ИИ-Агент &quot;Незнайка&quot; очень хорошо справляется со своей задачей.<br />Пока админы не засрали его запросами &quot;нарисуй какашку в 4к&quot;.</p>
     </td>
   </tr>
 </table>
@@ -49,12 +49,7 @@
   <a href="https://t.me/he3haukaX"><strong>Discuss a project</strong></a> · <a href="https://t.me/hplugin">hPlugin releases</a>
 </p>
 
-<h2>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Selected+projects" />
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Selected+projects" alt="Selected projects" />
-  </picture>
-</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Selected+projects" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Selected+projects" alt="Selected projects" /></picture></h2>
 
 I build Minecraft plugins, websites and applications. I’ve worked on a server with **around 500 concurrent players** and now build for communities with **100–200 players online**. My server work includes a private fork of **Leaf**.
 
@@ -97,30 +92,47 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
   <br /><sub>In-game screenshots and plugin features. Select a GIF to open its gallery on Modrinth.</sub>
 </p>
 
-<h2>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" />
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" alt="Download history" />
-  </picture>
-</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" alt="Download history" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/11b6bdaf5bce3a1dd2c352a95a38ca9d344fe68e/data/downloads.png" width="100%" alt="Total downloads over the last 30 days" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/downloads.png" width="100%" alt="Total downloads over 30 days" />
+<p><sub>Resources with the same name count once. Ratings and reviews come from both Spigot sites. Reviews appear in their original language.</sub></p>
 
-<sub>Each resource is counted once across platforms by name. Plugin reviews and ratings come from SpigotMC.ru and SpigotMC.org.</sub>
+<h3>Release activity · 30 days</h3>
+
+<p align="center">Releases <strong dir="ltr">26</strong> · Projects <strong dir="ltr">11</strong> · Release days <strong dir="ltr">10</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/releases.png" width="100%" alt="Release activity · 30 days" />
+
+<h3>Public views · <strong dir="ltr">≈473,745</strong></h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354,354</strong><br />
+      Posts <strong dir="ltr">296</strong> · Subscribers <strong dir="ltr">≈3,860</strong><br />
+      Average per post <strong dir="ltr">≈1,197</strong><br />
+      <a href="https://t.me/hplugin/601">Most viewed post</a> <strong dir="ltr">≈4,530</strong>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119,391</strong><br />
+      Resource pages <strong dir="ltr">61</strong><br />
+      GitHub · Stars <strong dir="ltr">13</strong><br />
+      Modrinth · Project follows <strong dir="ltr">7</strong>
+    </td>
+  </tr>
+</table>
+
+<p><sub>Telegram post views and SpigotMC.ru resource views only. Telegram rounds counts. Repeat views are included.</sub></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Profile+views&amp;color=885100&amp;style=flat-square" alt="Profile views" /></p>
 <!-- /graph -->
 
-<h2>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" />
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" alt="Latest releases" />
-  </picture>
-</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" alt="Latest releases" /></picture></h2>
 
 <!-- releases -->
 <table>
   <tr><th width="20%">Date</th><th width="35%">Project</th><th width="25%">Version</th><th width="20%">Platform</th></tr>
-  <tr><td>27 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.1"><code>v0.9.1</code></a></td><td>GitHub</td></tr>
+  <tr><td>27 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.2"><code>v0.9.2</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20 Dec 2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
@@ -128,12 +140,7 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 </table>
 <!-- /releases -->
 
-<h2>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" />
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" alt="Technology stack" />
-  </picture>
-</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Technology+stack" alt="Technology stack" /></picture></h2>
 
 <p align="center">
   <img height="42" src="https://skillicons.dev/icons?i=java,py,rust,cpp,cs,ts,js,go&amp;theme=dark" alt="Java, Python, Rust, C++, C#, TypeScript, JavaScript, Go" /><br />
@@ -163,15 +170,8 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 
 </details>
 
-<h2>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Custom+development" />
-    <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Custom+development" alt="Custom development" />
-  </picture>
-</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Custom+development" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Custom+development" alt="Custom development" /></picture></h2>
 
 I build custom mechanics, connect plugins to external services and optimize existing servers. Send me your server version, platform and a short description of what players should be able to do.
 
 **[Message me on Telegram ↗](https://t.me/he3haukaX)**
-
-<p align="right"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Profile+views&amp;color=885100&amp;style=flat-square" alt="Profile views" /></p>
