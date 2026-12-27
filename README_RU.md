@@ -16,7 +16,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong>15 915+ скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong>15 920+ скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   Опубликовано ресурсов <strong>67</strong> · Отзывов <strong>162</strong> · ★ <strong>4,88/5</strong> · Оценок <strong>154</strong>
 </p>
 <!-- /metrics -->
@@ -81,7 +81,7 @@
 </h2>
 
 <!-- graph -->
-<img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/downloads-ru.png" width="100%" alt="Общее число скачиваний за последние 30 дней" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/1b14dba26c3bb28a67b73a93ca57cd8c707ed13d/data/downloads-ru.png" width="100%" alt="Общее число скачиваний за последние 30 дней" />
 
 <sub>Ресурсы с одинаковым названием на разных площадках учитываются один раз. Отзывы и оценки плагинов собраны на SpigotMC.ru и SpigotMC.org.</sub>
 <!-- /graph -->

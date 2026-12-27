@@ -16,7 +16,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong>15,915+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong>15,920+ downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   <strong>67</strong> published resources · <strong>162</strong> reviews · ★ <strong>4.88/5</strong> from <strong>154</strong> ratings
 </p>
 <!-- /metrics -->
@@ -81,7 +81,7 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 </h2>
 
 <!-- graph -->
-<img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/downloads.png" width="100%" alt="Total downloads over the last 30 days" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/1b14dba26c3bb28a67b73a93ca57cd8c707ed13d/data/downloads.png" width="100%" alt="Total downloads over the last 30 days" />
 
 <sub>Each resource is counted once across platforms by name. Plugin reviews and ratings come from SpigotMC.ru and SpigotMC.org.</sub>
 <!-- /graph -->
