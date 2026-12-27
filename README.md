@@ -22,7 +22,7 @@ I started writing plugins because existing solutions lacked the flexibility and 
 ## Experience & results
 
 **150+ plugins · 7+ websites · 10+ applications**<br />
-**3.5K+ downloads on Modrinth**
+**[Modrinth downloads](https://modrinth.com/user/He3HaukaX) · 4,694**
 
 Previously worked with a server running **around 500 concurrent players**. I now also work with projects in the **100–200 concurrent-player range**, including servers using my published plugins.
 
