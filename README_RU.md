@@ -21,7 +21,7 @@
 
 ## Опыт и результаты
 
-**100+ плагинов · 5+ сайтов · 2+ приложения**  
+**150+ плагинов · 7+ сайтов · 10+ приложений**<br />
 **3.5K+ скачиваний на Modrinth**
 
 Работал с сервером с онлайном **около 500 игроков**. Сейчас также работаю с проектами на **100–200 игроков**, в том числе с серверами, использующими мои опубликованные плагины.
@@ -42,11 +42,18 @@
 
 | Направление | Стек |
 | :--- | :--- |
-| Языки и сборка | `Java 8+` · `Python` · `Maven` · `Gradle` |
-| Серверные платформы | `Paper` · `Spigot` · `Folia` · `Bukkit` |
-| Прокси | `Velocity` · `BungeeCord` |
-| Базы данных | `MySQL` · `PostgreSQL` · `SQLite` · `H2` |
-| Дополнительно | `Redis` · `YAML` · `NMS` |
+| Языки | `Java 8+` · `Python` · `Rust` · `C++` · `C#` · `TypeScript` · `JavaScript` · `Go` · `Luau` |
+| Инструменты сборки | `Maven` · `Gradle` · `Cargo` · `esbuild` |
+| Платформы Minecraft | `Paper` · `Folia` · `Spigot` · `Bukkit` · `Leaf` · `Fabric` |
+| Прокси | `Velocity` · `BungeeCord` · `Waterfall` · `NullCordX` |
+| Внутренние механизмы Minecraft | `NMS` · `CraftBukkit` · `Netty` · `NBT` · `Mixin` |
+| API и интеграции | `Adventure` · `MiniMessage` · `PlaceholderAPI` · `LuckPerms` · `WorldEdit` · `WorldGuard` · `ViaVersion` |
+| Базы данных | `MySQL` · `MariaDB` · `PostgreSQL` · `SQL Server` · `SQLite` · `H2` · `HSQLDB` |
+| Доступ к данным и кеширование | `JDBC` · `HikariCP` · `Redis` · `Lettuce` · `Caffeine` |
+| Веб и боты | `Node.js` · `WebSocket` · `aiohttp` · `aiogram` · `Mineflayer` |
+| Форматы данных | `YAML` · `JSON` · `TOML` |
+| Тесты и бенчмарки | `JUnit` · `Mockito` · `JMH` |
+| Разработка и развёртывание | `Git` · `GitHub Actions` · `Docker` · `Docker Compose` |
 
 ## Разработка на заказ
 

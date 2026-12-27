@@ -21,7 +21,7 @@ I started writing plugins because existing solutions lacked the flexibility and 
 
 ## Experience & results
 
-**100+ plugins · 5+ websites · 2+ applications**  
+**150+ plugins · 7+ websites · 10+ applications**<br />
 **3.5K+ downloads on Modrinth**
 
 Previously worked with a server running **around 500 concurrent players**. I now also work with projects in the **100–200 concurrent-player range**, including servers using my published plugins.
@@ -42,11 +42,18 @@ I have also developed a **private Minecraft server fork based on Leaf**. It has 
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages & build tools | `Java 8+` · `Python` · `Maven` · `Gradle` |
-| Server platforms | `Paper` · `Spigot` · `Folia` · `Bukkit` |
-| Proxies | `Velocity` · `BungeeCord` |
-| Databases | `MySQL` · `PostgreSQL` · `SQLite` · `H2` |
-| Additional tools & internals | `Redis` · `YAML` · `NMS` |
+| Languages | `Java 8+` · `Python` · `Rust` · `C++` · `C#` · `TypeScript` · `JavaScript` · `Go` · `Luau` |
+| Build tools | `Maven` · `Gradle` · `Cargo` · `esbuild` |
+| Minecraft platforms | `Paper` · `Folia` · `Spigot` · `Bukkit` · `Leaf` · `Fabric` |
+| Proxies | `Velocity` · `BungeeCord` · `Waterfall` · `NullCordX` |
+| Minecraft internals | `NMS` · `CraftBukkit` · `Netty` · `NBT` · `Mixin` |
+| APIs & integrations | `Adventure` · `MiniMessage` · `PlaceholderAPI` · `LuckPerms` · `WorldEdit` · `WorldGuard` · `ViaVersion` |
+| Databases | `MySQL` · `MariaDB` · `PostgreSQL` · `SQL Server` · `SQLite` · `H2` · `HSQLDB` |
+| Data access & caching | `JDBC` · `HikariCP` · `Redis` · `Lettuce` · `Caffeine` |
+| Web & bots | `Node.js` · `WebSocket` · `aiohttp` · `aiogram` · `Mineflayer` |
+| Data formats | `YAML` · `JSON` · `TOML` |
+| Testing & benchmarks | `JUnit` · `Mockito` · `JMH` |
+| Development & deployment | `Git` · `GitHub Actions` · `Docker` · `Docker Compose` |
 
 ## Custom development
 
