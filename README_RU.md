@@ -16,7 +16,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong><span dir="ltr">15 920+</span> скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong><span dir="ltr">15 924+</span> скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   Опубликовано ресурсов <strong dir="ltr">67</strong> · Отзывы <strong dir="ltr">162</strong> · Оценки <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4,9/5</strong>
 </p>
 
@@ -95,26 +95,26 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" alt="Динамика скачиваний" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/downloads-ru.png" width="100%" alt="Скачивания за 30 дней" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/downloads-ru.png" width="100%" alt="Скачивания за 30 дней" />
 <p><sub>Одноимённые ресурсы считаются один раз. Оценки и отзывы взяты с обеих площадок Spigot. Текст отзывов сохранён в оригинале.</sub></p>
 
 <h3>Активность релизов · 30 дней</h3>
 
 <p align="center">Релизы <strong dir="ltr">26</strong> · Проекты <strong dir="ltr">11</strong> · Дней с релизами <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/releases.png" width="100%" alt="Активность релизов · 30 дней" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/releases.png" width="100%" alt="Активность релизов · 30 дней" />
 
-<h3>Публичные просмотры · <strong dir="ltr">≈473 745</strong></h3>
+<h3>Публичные просмотры · <strong dir="ltr">≈473 838</strong></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 354</strong><br />
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 364</strong><br />
       Публикации <strong dir="ltr">296</strong> · Подписчики <strong dir="ltr">≈3 860</strong><br />
       В среднем на пост <strong dir="ltr">≈1 197</strong><br />
       <a href="https://t.me/hplugin/601">Самый популярный пост</a> <strong dir="ltr">≈4 530</strong>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 391</strong><br />
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 474</strong><br />
       Страницы ресурсов <strong dir="ltr">61</strong><br />
       GitHub · Звёзды <strong dir="ltr">13</strong><br />
       Modrinth · Подписки на проекты <strong dir="ltr">7</strong>

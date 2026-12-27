@@ -11,7 +11,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong><span dir="ltr">15 920+</span> descargas</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong><span dir="ltr">15 924+</span> descargas</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   Recursos publicados <strong dir="ltr">67</strong> · Reseñas <strong dir="ltr">162</strong> · Valoraciones <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4,9/5</strong>
 </p>
 
@@ -90,26 +90,26 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=Descargas" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=Descargas" alt="Descargas" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/downloads-es.png" width="100%" alt="Descargas en 30 días" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/downloads-es.png" width="100%" alt="Descargas en 30 días" />
 <p><sub>Los recursos con el mismo nombre se cuentan una sola vez. Las reseñas y valoraciones proceden de ambos sitios de Spigot. Las reseñas se muestran en su idioma original.</sub></p>
 
 <h3>Actividad de lanzamientos · 30 días</h3>
 
 <p align="center">Lanzamientos <strong dir="ltr">26</strong> · Proyectos <strong dir="ltr">11</strong> · Días con lanzamientos <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/releases.png" width="100%" alt="Actividad de lanzamientos · 30 días" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/releases.png" width="100%" alt="Actividad de lanzamientos · 30 días" />
 
-<h3>Vistas públicas · <strong dir="ltr">≈473 745</strong></h3>
+<h3>Vistas públicas · <strong dir="ltr">≈473 838</strong></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 354</strong><br />
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 364</strong><br />
       Publicaciones <strong dir="ltr">296</strong> · Suscriptores <strong dir="ltr">≈3 860</strong><br />
       Promedio por publicación <strong dir="ltr">≈1 197</strong><br />
       <a href="https://t.me/hplugin/601">Publicación más vista</a> <strong dir="ltr">≈4 530</strong>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 391</strong><br />
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 474</strong><br />
       Páginas de recursos <strong dir="ltr">61</strong><br />
       GitHub · Estrellas <strong dir="ltr">13</strong><br />
       Modrinth · Seguimientos de proyectos <strong dir="ltr">7</strong>

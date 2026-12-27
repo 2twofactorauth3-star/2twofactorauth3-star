@@ -9,7 +9,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong><span dir="ltr">15,920+</span> 次下载</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong><span dir="ltr">15,924+</span> 次下载</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   已发布资源 <strong dir="ltr">67</strong> · 评论 <strong dir="ltr">162</strong> · 评分次数 <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4.9/5</strong>
 </p>
 
@@ -88,26 +88,26 @@
 <h2 dir="ltr">下载趋势</h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/downloads-intl.png" width="100%" alt="近 30 天下载量" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/downloads-intl.png" width="100%" alt="近 30 天下载量" />
 <p><sub>同名资源只统计一次。评分和评论来自两个 Spigot 平台，评论保留原文。</sub></p>
 
 <h3>近 30 天发布动态</h3>
 
 <p align="center">发布版本 <strong dir="ltr">26</strong> · 项目 <strong dir="ltr">11</strong> · 发布天数 <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/a2a82a2339ced00fa7a7f37f6db1aac5d87aa5f4/data/releases.png" width="100%" alt="近 30 天发布动态" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/releases.png" width="100%" alt="近 30 天发布动态" />
 
-<h3>公开浏览量 · <strong dir="ltr">≈473,745</strong></h3>
+<h3>公开浏览量 · <strong dir="ltr">≈473,838</strong></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354,354</strong><br />
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354,364</strong><br />
       帖子 <strong dir="ltr">296</strong> · 订阅者 <strong dir="ltr">≈3,860</strong><br />
       平均每篇 <strong dir="ltr">≈1,197</strong><br />
       <a href="https://t.me/hplugin/601">浏览量最高的帖子</a> <strong dir="ltr">≈4,530</strong>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119,391</strong><br />
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119,474</strong><br />
       资源页面 <strong dir="ltr">61</strong><br />
       GitHub · 星标 <strong dir="ltr">13</strong><br />
       Modrinth · 项目关注数 <strong dir="ltr">7</strong>
