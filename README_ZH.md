@@ -20,24 +20,22 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/overview-zh.png" width="100%" alt="下载量 15,957+ · 浏览量 ≈474,512 · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/overview-zh.png" width="100%" alt="下载量 15,993+ · 累计浏览量 ≈717,209 · 平台数据 · Telegram 354,617, SpigotMC.ru 120,072 · 按下载量 5% · Modrinth ≈94,160, SpigotMC.org ≈129,320, GitHub ≈19,040 · ★ 4.9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/recap-all-zh.png" width="100%" alt="发布版本 436 · 项目 67 · Telegram 帖子 296 · 按发帖月份统计浏览量 354,599" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-all-zh.png" width="100%" alt="发布版本 439 · 项目 67 · Telegram 帖子 296 · 按发帖月份统计浏览量 354,617" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/recap-2026-zh.png" width="100%" alt="发布版本 319 · 项目 57 · Telegram 帖子 181 · 按发帖月份统计浏览量 266,852" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-2026-zh.png" width="100%" alt="发布版本 322 · 项目 57 · Telegram 帖子 181 · 按发帖月份统计浏览量 266,870" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,747" />
 </details>
-
-<sub>上次完整统计</sub>
 
 <table align="center">
   <tr><th colspan="2">最新评分</th></tr>
@@ -110,11 +108,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">日期</th><th width="35%">项目</th><th width="25%">版本</th><th width="20%">平台</th></tr>
-  <tr><td>2026年12月28日</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.2.0"><code>v1.2.0</code></a></td><td>GitHub</td></tr>
+  <tr><td>2026年12月28日</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.1"><code>7.0.17-v2.3.1</code></a></td><td>GitHub</td></tr>
+  <tr><td>2026年12月28日</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
   <tr><td>2026年12月28日</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>2026年12月27日</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>2026年12月27日</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/hPlugin/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
-  <tr><td>2026年12月20日</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 

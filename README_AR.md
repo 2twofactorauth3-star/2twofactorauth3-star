@@ -20,24 +20,22 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/overview-ar.png" width="100%" alt="التنزيلات 15,957+ · المشاهدات ≈474,512 · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/overview-ar.png" width="100%" alt="التنزيلات 15,993+ · المشاهدات التقديرية ≈717,209 · عدادات المنصات · Telegram 354,617, SpigotMC.ru 120,072 · حسب التنزيلات 5% · Modrinth ≈94,160, SpigotMC.org ≈129,320, GitHub ≈19,040 · ★ 4.9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3 dir="rtl">كل الفترات</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/recap-all-ar.png" width="100%" alt="الإصدارات 436 · المشاريع 67 · منشورات Telegram 296 · المشاهدات حسب شهر النشر 354,599" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-all-ar.png" width="100%" alt="الإصدارات 439 · المشاريع 67 · منشورات Telegram 296 · المشاهدات حسب شهر النشر 354,617" />
 
 <details><summary dir="rtl"><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/recap-2026-ar.png" width="100%" alt="الإصدارات 319 · المشاريع 57 · منشورات Telegram 181 · المشاهدات حسب شهر النشر 266,852" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-2026-ar.png" width="100%" alt="الإصدارات 322 · المشاريع 57 · منشورات Telegram 181 · المشاهدات حسب شهر النشر 266,870" />
 </details>
 
 <details><summary dir="rtl"><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,747" />
 </details>
-
-<sub>آخر إحصاء كامل</sub>
 
 <table align="center">
   <tr><th colspan="2">أحدث التقييمات</th></tr>
@@ -110,11 +108,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">التاريخ</th><th width="35%">المشروع</th><th width="25%">الإصدار</th><th width="20%">المنصة</th></tr>
-  <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.2.0"><code>v1.2.0</code></a></td><td>GitHub</td></tr>
+  <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.1"><code>7.0.17-v2.3.1</code></a></td><td>GitHub</td></tr>
+  <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
   <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/hPlugin/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
-  <tr><td>20/12/2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 
