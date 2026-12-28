@@ -20,24 +20,22 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/overview-zh.png" width="100%" alt="下载量 16,013+ · 累计浏览量 ≈960,747 · 平台数据 · Telegram 354,875, SpigotMC.ru 120,072 · 按下载量 2.5% · Modrinth ≈188,320, SpigotMC.org ≈258,680, GitHub ≈38,800 · ★ 4.9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/overview-zh.png" width="100%" alt="下载量 16,032+ · SpigotMC.org 6,467 (+12) · Modrinth 4,709 (+15) · SpigotMC.ru 3,869 (+3) · GitHub 987 (+87) · 累计浏览量 ≈880,889 (+5,118) · 平台数据 · Telegram 355,091 (+727), SpigotMC.ru 120,364 (+890) · 按下载量 · SpigotMC.org ≈215,567 (+367), Modrinth ≈156,967 (+434), GitHub ≈32,900 (+2,700) · ★ 4.9/5" />
+<p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-all-zh.png" width="100%" alt="发布版本 439 · 项目 67 · Telegram 帖子 297 · 按发帖月份统计浏览量 354,875" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/recap-all-zh.png" width="100%" alt="发布版本 440 · 项目 67 · Telegram 帖子 297 · 按发帖月份统计浏览量 355,091" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2026-zh.png" width="100%" alt="发布版本 322 · 项目 57 · Telegram 帖子 182 · 按发帖月份统计浏览量 267,029" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/recap-2026-zh.png" width="100%" alt="发布版本 323 · 项目 57 · Telegram 帖子 182 · 按发帖月份统计浏览量 267,245" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,846" />
 </details>
-
-<sub>上次完整统计</sub>
 
 <table align="center">
   <tr><th colspan="2">最新评分</th></tr>
@@ -110,7 +108,7 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">日期</th><th width="35%">项目</th><th width="25%">版本</th><th width="20%">平台</th></tr>
-  <tr><td>2026年12月28日</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.1"><code>7.0.17-v2.3.1</code></a></td><td>GitHub</td></tr>
+  <tr><td>2026年12月28日</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.3"><code>7.0.17-v2.3.3</code></a></td><td>GitHub</td></tr>
   <tr><td>2026年12月28日</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
   <tr><td>2026年12月28日</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>2026年12月27日</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>

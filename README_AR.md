@@ -20,24 +20,22 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/overview-ar.png" width="100%" alt="التنزيلات 16,013+ · المشاهدات التقديرية ≈960,747 · عدادات المنصات · Telegram 354,875, SpigotMC.ru 120,072 · حسب التنزيلات 2.5% · Modrinth ≈188,320, SpigotMC.org ≈258,680, GitHub ≈38,800 · ★ 4.9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/overview-ar.png" width="100%" alt="التنزيلات 16,032+ · SpigotMC.org 6,467 (+12) · Modrinth 4,709 (+15) · SpigotMC.ru 3,869 (+3) · GitHub 987 (+87) · المشاهدات التقديرية ≈880,889 (+5,118) · عدادات المنصات · Telegram 355,091 (+727), SpigotMC.ru 120,364 (+890) · حسب التنزيلات · SpigotMC.org ≈215,567 (+367), Modrinth ≈156,967 (+434), GitHub ≈32,900 (+2,700) · ★ 4.9/5" />
+<p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3 dir="rtl">كل الفترات</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-all-ar.png" width="100%" alt="الإصدارات 439 · المشاريع 67 · منشورات Telegram 297 · المشاهدات حسب شهر النشر 354,875" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/recap-all-ar.png" width="100%" alt="الإصدارات 440 · المشاريع 67 · منشورات Telegram 297 · المشاهدات حسب شهر النشر 355,091" />
 
 <details><summary dir="rtl"><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2026-ar.png" width="100%" alt="الإصدارات 322 · المشاريع 57 · منشورات Telegram 182 · المشاهدات حسب شهر النشر 267,029" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/recap-2026-ar.png" width="100%" alt="الإصدارات 323 · المشاريع 57 · منشورات Telegram 182 · المشاهدات حسب شهر النشر 267,245" />
 </details>
 
 <details><summary dir="rtl"><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3ccabbe384d2056978b3becc86b69e6df8d41401/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,846" />
 </details>
-
-<sub>آخر إحصاء كامل</sub>
 
 <table align="center">
   <tr><th colspan="2">أحدث التقييمات</th></tr>
@@ -110,7 +108,7 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">التاريخ</th><th width="35%">المشروع</th><th width="25%">الإصدار</th><th width="20%">المنصة</th></tr>
-  <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.1"><code>7.0.17-v2.3.1</code></a></td><td>GitHub</td></tr>
+  <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.3"><code>7.0.17-v2.3.3</code></a></td><td>GitHub</td></tr>
   <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
   <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
