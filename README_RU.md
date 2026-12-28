@@ -1,7 +1,7 @@
 <p align="center" dir="ltr"><a href="./README.md">English</a> · <strong>Русский</strong> · <a href="./README_AR.md">العربية</a> · <a href="./README_ES.md">Español</a> · <a href="./README_ZH.md">中文</a> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
 <p align="center">
   <strong>Java-разработчик · Плагины и серверные ядра Minecraft</strong><br />
@@ -19,21 +19,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-ru.png" width="100%" alt="Скачивания 15 945+ · Просмотры ≈474 341 · ★ 4,9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-ru.png" width="100%" alt="Скачивания 15 945+ · Просмотры ≈474 341 · ★ 4,9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>За всё время</h3>
 
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-ru.png" width="100%" alt="Релизы 434 · Проекты 67 · Посты Telegram 296 · Просмотры постов 354 589" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-ru.png" width="100%" alt="Релизы 434 · Проекты 67 · Посты Telegram 296 · Просмотры постов 354 589" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-ru.png" width="100%" alt="Релизы 317 · Проекты 57 · Посты Telegram 181 · Просмотры постов 266 842" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-ru.png" width="100%" alt="Релизы 317 · Проекты 57 · Посты Telegram 181 · Просмотры постов 266 842" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 747" />
 </details>
 
 <sub>Последний полный замер</sub>
@@ -69,11 +69,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
+      <strong><a href="https://github.com/hPlugin/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
       <p>Тест FPS и автоподбор графики.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
+      <strong><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
       <p>Защита регионов и лимиты приватов.</p>
     </td>
   </tr>
@@ -100,8 +100,8 @@
 </table>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
-  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
 </p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" alt="Последние релизы" /></picture></h2>
@@ -110,19 +110,19 @@
 <table>
   <tr><th width="20%">Дата</th><th width="35%">Проект</th><th width="25%">Версия</th><th width="20%">Площадка</th></tr>
   <tr><td>28.12.2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>28.12.2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
-  <tr><td>27.12.2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
-  <tr><td>27.12.2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
+  <tr><td>28.12.2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
+  <tr><td>27.12.2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
+  <tr><td>27.12.2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/hPlugin/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20.12.2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A1%D1%82%D0%B5%D0%BA+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A1%D1%82%D0%B5%D0%BA+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9" alt="Стек технологий" /></picture></h2>
 
-<p align="center">
-  <img height="42" src="https://skillicons.dev/icons?i=java,py,rust,cpp,cs,ts,js,go&amp;theme=dark" alt="Java, Python, Rust, C++, C#, TypeScript, JavaScript, Go" /><br />
-  <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/30fccf1bed9a1f191530be5ef31dbdb69975e5d2/brand/stack-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/30fccf1bed9a1f191530be5ef31dbdb69975e5d2/brand/stack.png" width="100%" alt="Java 8+, Python, Rust, C++, C#, TypeScript, JavaScript, Go, Luau, Maven, Gradle, Cargo, esbuild, Paper, Folia, Spigot, Bukkit, Leaf, Fabric, Velocity, BungeeCord, Waterfall, NullCordX, MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, H2, HSQLDB, Node.js, WebSocket, aiohttp, aiogram, Mineflayer, NMS, CraftBukkit, Netty, NBT, Mixin, Adventure, MiniMessage, PlaceholderAPI, LuckPerms, WorldEdit, WorldGuard, ViaVersion, JDBC, HikariCP, Redis, Lettuce, Caffeine, YAML, JSON, TOML, JUnit, Mockito, JMH, Git, GitHub Actions, Docker, Docker Compose" />
+</picture>
 
 <details>
 <summary><strong>Технологии</strong></summary>

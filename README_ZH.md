@@ -1,7 +1,7 @@
 <p align="center" dir="ltr"><a href="./README.md">English</a> · <a href="./README_RU.md">Русский</a> · <a href="./README_AR.md">العربية</a> · <a href="./README_ES.md">Español</a> · <strong>中文</strong> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
 <p align="center"><strong>Java 开发者 · Minecraft 插件与服务端开发</strong><br />5 年 Java 开发经验 · 1 年 Python 开发经验</p>
 
@@ -12,21 +12,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-zh.png" width="100%" alt="下载量 15,945+ · 浏览量 ≈474,341 · ★ 4.9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-zh.png" width="100%" alt="下载量 15,945+ · 浏览量 ≈474,341 · ★ 4.9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
 
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-zh.png" width="100%" alt="发布版本 434 · 项目 67 · Telegram 帖子 296 · 按发帖月份统计浏览量 354,589" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-zh.png" width="100%" alt="发布版本 434 · 项目 67 · Telegram 帖子 296 · 按发帖月份统计浏览量 354,589" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-zh.png" width="100%" alt="发布版本 317 · 项目 57 · Telegram 帖子 181 · 按发帖月份统计浏览量 266,842" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-zh.png" width="100%" alt="发布版本 317 · 项目 57 · Telegram 帖子 181 · 按发帖月份统计浏览量 266,842" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,747" />
 </details>
 
 <sub>上次完整统计</sub>
@@ -62,11 +62,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
+      <strong><a href="https://github.com/hPlugin/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
       <p>帧率测试与画质自动优化。</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
+      <strong><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
       <p>区域保护与领地数量限制。</p>
     </td>
   </tr>
@@ -93,8 +93,8 @@
 </table>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
-  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
 </p>
 
 <h2 dir="ltr">最新版本</h2>
@@ -103,19 +103,19 @@
 <table>
   <tr><th width="20%">日期</th><th width="35%">项目</th><th width="25%">版本</th><th width="20%">平台</th></tr>
   <tr><td>2026年12月28日</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>2026年12月28日</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
-  <tr><td>2026年12月27日</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
-  <tr><td>2026年12月27日</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
+  <tr><td>2026年12月28日</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
+  <tr><td>2026年12月27日</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
+  <tr><td>2026年12月27日</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/hPlugin/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>2026年12月20日</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 
 <h2 dir="ltr">技术栈</h2>
 
-<p align="center">
-  <img height="42" src="https://skillicons.dev/icons?i=java,py,rust,cpp,cs,ts,js,go&amp;theme=dark" alt="Java, Python, Rust, C++, C#, TypeScript, JavaScript, Go" /><br />
-  <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/30fccf1bed9a1f191530be5ef31dbdb69975e5d2/brand/stack-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/30fccf1bed9a1f191530be5ef31dbdb69975e5d2/brand/stack.png" width="100%" alt="Java 8+, Python, Rust, C++, C#, TypeScript, JavaScript, Go, Luau, Maven, Gradle, Cargo, esbuild, Paper, Folia, Spigot, Bukkit, Leaf, Fabric, Velocity, BungeeCord, Waterfall, NullCordX, MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, H2, HSQLDB, Node.js, WebSocket, aiohttp, aiogram, Mineflayer, NMS, CraftBukkit, Netty, NBT, Mixin, Adventure, MiniMessage, PlaceholderAPI, LuckPerms, WorldEdit, WorldGuard, ViaVersion, JDBC, HikariCP, Redis, Lettuce, Caffeine, YAML, JSON, TOML, JUnit, Mockito, JMH, Git, GitHub Actions, Docker, Docker Compose" />
+</picture>
 
 <details>
 <summary><strong>按类别查看完整技术栈</strong></summary>

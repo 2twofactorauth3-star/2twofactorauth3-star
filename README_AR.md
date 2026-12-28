@@ -1,7 +1,7 @@
 <p align="center" dir="ltr"><a href="./README.md">English</a> · <a href="./README_RU.md">Русский</a> · <strong>العربية</strong> · <a href="./README_ES.md">Español</a> · <a href="./README_ZH.md">中文</a> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
 <p align="center" dir="rtl"><strong>مطوّر Java · إضافات Minecraft وبرمجيات الخوادم</strong><br />خمس سنوات من الخبرة في Java وسنة في Python</p>
 
@@ -12,21 +12,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-ar.png" width="100%" alt="التنزيلات 15,945+ · المشاهدات ≈474,341 · ★ 4.9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-ar.png" width="100%" alt="التنزيلات 15,945+ · المشاهدات ≈474,341 · ★ 4.9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3 dir="rtl">كل الفترات</h3>
 
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-ar.png" width="100%" alt="الإصدارات 434 · المشاريع 67 · منشورات Telegram 296 · المشاهدات حسب شهر النشر 354,589" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-ar.png" width="100%" alt="الإصدارات 434 · المشاريع 67 · منشورات Telegram 296 · المشاهدات حسب شهر النشر 354,589" />
 
 <details><summary dir="rtl"><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-ar.png" width="100%" alt="الإصدارات 317 · المشاريع 57 · منشورات Telegram 181 · المشاهدات حسب شهر النشر 266,842" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-ar.png" width="100%" alt="الإصدارات 317 · المشاريع 57 · منشورات Telegram 181 · المشاهدات حسب شهر النشر 266,842" />
 </details>
 
 <details><summary dir="rtl"><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,747" />
 </details>
 
 <sub>آخر إحصاء كامل</sub>
@@ -62,11 +62,11 @@
 <table>
   <tr>
     <td width="50%" valign="top" dir="rtl">
-      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
+      <strong><a href="https://github.com/hPlugin/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
       <p dir="rtl">اختبار معدل الإطارات وضبط الرسومات تلقائيًا.</p>
     </td>
     <td width="50%" valign="top" dir="rtl">
-      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
+      <strong><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
       <p dir="rtl">حماية المناطق وتحديد عدد الأراضي.</p>
     </td>
   </tr>
@@ -93,8 +93,8 @@
 </table>
 
 <p align="center">
-  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
-  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
 </p>
 
 <h2 dir="rtl">أحدث الإصدارات</h2>
@@ -103,19 +103,19 @@
 <table>
   <tr><th width="20%">التاريخ</th><th width="35%">المشروع</th><th width="25%">الإصدار</th><th width="20%">المنصة</th></tr>
   <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
-  <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
-  <tr><td>27/12/2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
+  <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
+  <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
+  <tr><td>27/12/2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/hPlugin/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20/12/2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 
 <h2 dir="rtl">التقنيات</h2>
 
-<p align="center">
-  <img height="42" src="https://skillicons.dev/icons?i=java,py,rust,cpp,cs,ts,js,go&amp;theme=dark" alt="Java, Python, Rust, C++, C#, TypeScript, JavaScript, Go" /><br />
-  <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/30fccf1bed9a1f191530be5ef31dbdb69975e5d2/brand/stack-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/30fccf1bed9a1f191530be5ef31dbdb69975e5d2/brand/stack.png" width="100%" alt="Java 8+, Python, Rust, C++, C#, TypeScript, JavaScript, Go, Luau, Maven, Gradle, Cargo, esbuild, Paper, Folia, Spigot, Bukkit, Leaf, Fabric, Velocity, BungeeCord, Waterfall, NullCordX, MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, H2, HSQLDB, Node.js, WebSocket, aiohttp, aiogram, Mineflayer, NMS, CraftBukkit, Netty, NBT, Mixin, Adventure, MiniMessage, PlaceholderAPI, LuckPerms, WorldEdit, WorldGuard, ViaVersion, JDBC, HikariCP, Redis, Lettuce, Caffeine, YAML, JSON, TOML, JUnit, Mockito, JMH, Git, GitHub Actions, Docker, Docker Compose" />
+</picture>
 
 <details>
 <summary dir="rtl"><strong>كل التقنيات حسب الفئة</strong></summary>
