@@ -20,29 +20,31 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/94d2c885bbb6ca1f545ae83ecf2ff3c19458898b/data/overview-ar.png" width="100%" alt="التنزيلات 16,032+ · SpigotMC.org 6,467 (+12) · Modrinth 4,709 (+15) · SpigotMC.ru 3,869 (+3) · GitHub 987 (+87) · المشاهدات التقديرية 880,965 (+5,194) · عدادات المنصات · Telegram 355,096 (+732), SpigotMC.ru 120,435 (+961) · حسب التنزيلات · SpigotMC.org 215,567 (+367), Modrinth 156,967 (+434), GitHub 32,900 (+2,700) · ★ 4.9/5" />
-<p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/overview-ar.png" width="100%" alt="التنزيلات 16,042+ · SpigotMC.org 6,469 (+14) · Modrinth 4,710 (+16) · SpigotMC.ru 3,869 (—) · GitHub 989 (+89) · BuiltByBit 5 (—) · المشاهدات التقديرية 881,375 (+5,484) · عدادات المنصات · Telegram 355,134 (+770), SpigotMC.ru 120,521 (+1,047), BuiltByBit 120 (—) · حسب التنزيلات · SpigotMC.org 215,633 (+433), Modrinth 157,000 (+467), GitHub 32,967 (+2,767) · ★ 4.9/5" />
+<p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3 dir="rtl">كل الفترات</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/94d2c885bbb6ca1f545ae83ecf2ff3c19458898b/data/recap-all-ar.png" width="100%" alt="الإصدارات 440 · المشاريع 67 · منشورات Telegram 297 · المشاهدات حسب شهر النشر 355,096" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/recap-all-ar.png" width="100%" alt="الإصدارات 441 · المشاريع 67 · منشورات Telegram 297 · المشاهدات حسب شهر النشر 355,134" />
 
 <details><summary dir="rtl"><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/94d2c885bbb6ca1f545ae83ecf2ff3c19458898b/data/recap-2026-ar.png" width="100%" alt="الإصدارات 323 · المشاريع 57 · منشورات Telegram 182 · المشاهدات حسب شهر النشر 267,250" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/recap-2026-ar.png" width="100%" alt="الإصدارات 324 · المشاريع 57 · منشورات Telegram 182 · المشاهدات حسب شهر النشر 267,288" />
 </details>
 
 <details><summary dir="rtl"><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/94d2c885bbb6ca1f545ae83ecf2ff3c19458898b/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,846" />
 </details>
+
+<sub>آخر إحصاء كامل</sub>
 
 <table align="center">
   <tr><th colspan="2">أحدث التقييمات</th></tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <strong><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/#review-657984-1632755">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>AllFiRE0 · SpigotMC.org · 29/10/2026</sub><p dir="auto">Cool fork!<br />I hope the plugin will be updated and won&#x27;t carry over bugs from WG<br />Please add the ability to output messages to different text windows,…</p><details><summary>قراءة النص كاملًا</summary><p dir="auto">for example by default it&#x27;s text in chat,<br />&quot;key: actionbar! &amp;ftext&quot; text in the actionbar,<br />&quot;key: title! &amp;ftitle text\n&amp;fsubtitle text&quot;<br />Also, a configurable delay for the deny-message to prevent spam when trying to break someone else&#x27;s block and the like<br />Thanks!</p></details>
+      <sub>AllFiRE0 · SpigotMC.org · 28/12/2026</sub><p dir="auto">Cool fork!<br />I hope the plugin will be updated and won&#x27;t carry over bugs from WG<br />Please add the ability to output messages to different text windows,…</p><details><summary>قراءة النص كاملًا</summary><p dir="auto">for example by default it&#x27;s text in chat,<br />&quot;key: actionbar! &amp;ftext&quot; text in the actionbar,<br />&quot;key: title! &amp;ftitle text\n&amp;fsubtitle text&quot;<br />Also, a configurable delay for the deny-message to prevent spam when trying to break someone else&#x27;s block and the like<br />Thanks!</p></details>
     </td>
     <td width="50%" align="center" valign="top">
       <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-656422-2355141">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
@@ -108,7 +110,7 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">التاريخ</th><th width="35%">المشروع</th><th width="25%">الإصدار</th><th width="20%">المنصة</th></tr>
-  <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://github.com/hPlugin/WorldGuard-fork-hplugin/releases/tag/7.0.17-v2.3.3"><code>7.0.17-v2.3.3</code></a></td><td>GitHub</td></tr>
+  <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/"><code>v2.3.3</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
   <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
