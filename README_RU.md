@@ -15,34 +15,8 @@
 </p>
 
 <!-- metrics -->
-<p align="center">
-  <strong><span dir="ltr">15 937+</span> скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
-  Опубликовано ресурсов <strong dir="ltr">67</strong> · Отзывы <strong dir="ltr">162</strong> · Оценки <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4,9/5</strong>
-</p>
-
-<table align="center">
-  <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8" alt="Последние оценки" /></th></tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <strong><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/#review-657984-1632755">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>AllFiRE0 · SpigotMC.org · 29.10.2026</sub><p dir="auto">Cool fork!<br />I hope the plugin will be updated and won&#x27;t carry over bugs from WG<br />Please add the ability to output messages to different text windows,…</p><details><summary>Читать полностью</summary><p dir="auto">for example by default it&#x27;s text in chat,<br />&quot;key: actionbar! &amp;ftext&quot; text in the actionbar,<br />&quot;key: title! &amp;ftitle text\n&amp;fsubtitle text&quot;<br />Also, a configurable delay for the deny-message to prevent spam when trying to break someone else&#x27;s block and the like<br />Thanks!</p></details>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-656422-2355141">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>ElMelas · SpigotMC.org · 28.10.2026</sub><p dir="auto">Very good plugin, 10/10, good idea an it works perfect.<br />The dev is so nice :) Thanks so muuch</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6297">WorldGuardFork</a></strong> · ⭐ <strong>4/5</strong><br />
-      <sub>gdfgdgsd · SpigotMC.ru · 24.10.2026</sub><p dir="auto">ИИ-Агент &quot;Незнайка&quot; очень хорошо справляется со своей задачей.<br />Пока админы не засрали его запросами &quot;нарисуй какашку в 4к&quot;.</p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6294">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>BrickX · SpigotMC.ru · 22.10.2026</sub><p dir="auto">ИИ-Агент &quot;Незнайка&quot; очень хорошо справляется со своей задачей.<br />Пока админы не засрали его запросами &quot;нарисуй какашку в 4к&quot;.</p>
-    </td>
-  </tr>
-</table>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-ru.png" width="100%" alt="Скачивания 15 942+ · Просмотры ≈474 341 · ★ 4,9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
 <!-- /metrics -->
 
 <p align="center">
@@ -95,63 +69,43 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" alt="Динамика скачиваний" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/downloads-ru.png" width="100%" alt="Скачивания за 30 дней" />
-<p><sub>Одноимённые ресурсы считаются один раз. Оценки и отзывы взяты с обеих площадок Spigot. Текст отзывов сохранён в оригинале.</sub></p>
+<h3>За всё время</h3>
 
-<h3>Активность релизов · 30 дней</h3>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-all-ru.png" width="100%" alt="Релизы 434 · Проекты 67 · Посты Telegram 296 · Просмотры постов 354 589" />
 
-<p align="center">Релизы <strong dir="ltr">27</strong> · Проекты <strong dir="ltr">11</strong> · Дней с релизами <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/releases.png" width="100%" alt="Активность релизов · 30 дней" />
+<details><summary><strong>2026</strong></summary>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-2026-ru.png" width="100%" alt="Релизы 317 · Проекты 57 · Посты Telegram 181 · Просмотры постов 266 842" />
+</details>
 
-<h3>Публичные просмотры · <strong dir="ltr">≈474 241</strong></h3>
+<details><summary><strong>2025</strong></summary>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 747" />
+</details>
 
-<table>
+<sub>Последний полный замер</sub>
+
+<table align="center">
+  <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8" alt="Последние оценки" /></th></tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 564</strong><br />
-      Публикации <strong dir="ltr">296</strong> · Подписчики <strong dir="ltr">≈3 870</strong><br />
-      В среднем на пост <strong dir="ltr">≈1 198</strong><br />
-      <a href="https://t.me/hplugin/601">Самый популярный пост</a> <strong dir="ltr">≈4 530</strong>
+    <td width="50%" align="center" valign="top">
+      <strong><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/#review-657984-1632755">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>AllFiRE0 · SpigotMC.org · 29.10.2026</sub><p dir="auto">Cool fork!<br />I hope the plugin will be updated and won&#x27;t carry over bugs from WG<br />Please add the ability to output messages to different text windows,…</p><details><summary>Читать полностью</summary><p dir="auto">for example by default it&#x27;s text in chat,<br />&quot;key: actionbar! &amp;ftext&quot; text in the actionbar,<br />&quot;key: title! &amp;ftitle text\n&amp;fsubtitle text&quot;<br />Also, a configurable delay for the deny-message to prevent spam when trying to break someone else&#x27;s block and the like<br />Thanks!</p></details>
     </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 677</strong><br />
-      Страницы ресурсов <strong dir="ltr">61</strong><br />
-      GitHub · Звёзды <strong dir="ltr">13</strong><br />
-      Modrinth · Подписки на проекты <strong dir="ltr">7</strong>
+    <td width="50%" align="center" valign="top">
+      <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-656422-2355141">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>ElMelas · SpigotMC.org · 28.10.2026</sub><p dir="auto">Very good plugin, 10/10, good idea an it works perfect.<br />The dev is so nice :) Thanks so muuch</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6297">WorldGuardFork</a></strong> · ⭐ <strong>4/5</strong><br />
+      <sub>gdfgdgsd · SpigotMC.ru · 24.10.2026</sub><p dir="auto">ИИ-Агент &quot;Незнайка&quot; очень хорошо справляется со своей задачей.<br />Пока админы не засрали его запросами &quot;нарисуй какашку в 4к&quot;.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/worldguardfork-paper-folia-rekomenduetsja-na-kazhdyj-sovremennyj-server.6101/#resource-review-6294">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>BrickX · SpigotMC.ru · 22.10.2026</sub><p dir="auto">ИИ-Агент &quot;Незнайка&quot; очень хорошо справляется со своей задачей.<br />Пока админы не засрали его запросами &quot;нарисуй какашку в 4к&quot;.</p>
     </td>
   </tr>
 </table>
-
-<p><sub>Сумма просмотров постов Telegram и страниц ресурсов SpigotMC.ru. Telegram округляет значения. Повторные просмотры учитываются.</sub></p>
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
-
-<h3>Итоги по годам · За всё время</h3>
-
-<p align="center">🟨 Релизы <strong dir="ltr">433</strong> · 🟩 Посты Telegram <strong dir="ltr">296</strong> · 🟦 Вклады на GitHub <strong dir="ltr">46</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-all.png" width="100%" alt="Активность по месяцам · За всё время" />
-<p align="center">Проекты <strong dir="ltr">67</strong> · Дней с релизами <strong dir="ltr">247</strong> · Дней активности на GitHub <strong dir="ltr">12</strong><br />
-Просмотры этих постов на сегодня <strong dir="ltr">≈354 564</strong> · Больше всего релизов <strong dir="ltr">hAirdrops · 51</strong>
-</p>
-
-<details><summary><strong>2026</strong> · Релизы 316 · Проекты 57</summary>
-<p align="center">🟨 Релизы <strong dir="ltr">316</strong> · 🟩 Посты Telegram <strong dir="ltr">181</strong> · 🟦 Вклады на GitHub <strong dir="ltr">46</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2026.png" width="100%" alt="Активность по месяцам · 2026" />
-<p align="center">Проекты <strong dir="ltr">57</strong> · Новые проекты <strong dir="ltr">42</strong> · Дней с релизами <strong dir="ltr">169</strong> · Дней активности на GitHub <strong dir="ltr">12</strong><br />
-Просмотры этих постов на сегодня <strong dir="ltr">≈266 817</strong> · Больше всего релизов <strong dir="ltr">hAirdrops · 51</strong>
-<br /><sub>Прирост скачиваний <strong dir="ltr">+22</strong> · <span dir="ltr">27.12.2026 – 28.12.2026</span></sub>
-</p>
-</details>
-
-<details><summary><strong>2025</strong> · Релизы 117 · Проекты 25</summary>
-<p align="center">🟨 Релизы <strong dir="ltr">117</strong> · 🟩 Посты Telegram <strong dir="ltr">115</strong> · 🟦 Вклады на GitHub <strong dir="ltr">0</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2025.png" width="100%" alt="Активность по месяцам · 2025" />
-<p align="center">Проекты <strong dir="ltr">25</strong> · Новые проекты <strong dir="ltr">25</strong> · Дней с релизами <strong dir="ltr">78</strong> · Дней активности на GitHub <strong dir="ltr">0</strong><br />
-Просмотры этих постов на сегодня <strong dir="ltr">≈87 747</strong> · Больше всего релизов <strong dir="ltr">hZevsEvent · 15</strong>
-</p>
-</details>
-
-<p><sub><strong>2027</strong> · Сбор начнётся 1 января</sub></p>
 <!-- /graph -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" alt="Последние релизы" /></picture></h2>
@@ -159,11 +113,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Дата</th><th width="35%">Проект</th><th width="25%">Версия</th><th width="20%">Площадка</th></tr>
+  <tr><td>28.12.2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://spigotmc.ru/resources/hantifarmkills-zaschita-statistiki-ubijstv-ot-farma-povtornyx-ubijstv.6163/"><code>v1.2</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>28.12.2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
   <tr><td>27.12.2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27.12.2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20.12.2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
-  <tr><td>20.12.2026</td><td><strong>ToolRiseVPN Extensions</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/tag/v1.1.0"><code>v1.1.0</code></a></td><td>GitHub</td></tr>
 </table>
 <!-- /releases -->
 
