@@ -20,22 +20,24 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/overview-ar.png" width="100%" alt="التنزيلات 15,993+ · المشاهدات التقديرية ≈717,209 · عدادات المنصات · Telegram 354,617, SpigotMC.ru 120,072 · حسب التنزيلات 5% · Modrinth ≈94,160, SpigotMC.org ≈129,320, GitHub ≈19,040 · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/f134e17596420f64f09a40f13612e478bbf2bf59/data/overview-ar.png" width="100%" alt="التنزيلات 16,010+ · المشاهدات التقديرية ≈636,614 · عدادات المنصات · Telegram 354,636, SpigotMC.ru 120,072 · حسب التنزيلات 7.5% · Modrinth ≈62,773, SpigotMC.org ≈86,213, GitHub ≈12,920 · ★ 4.9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3 dir="rtl">كل الفترات</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-all-ar.png" width="100%" alt="الإصدارات 439 · المشاريع 67 · منشورات Telegram 296 · المشاهدات حسب شهر النشر 354,617" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/f134e17596420f64f09a40f13612e478bbf2bf59/data/recap-all-ar.png" width="100%" alt="الإصدارات 439 · المشاريع 67 · منشورات Telegram 296 · المشاهدات حسب شهر النشر 354,636" />
 
 <details><summary dir="rtl"><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-2026-ar.png" width="100%" alt="الإصدارات 322 · المشاريع 57 · منشورات Telegram 181 · المشاهدات حسب شهر النشر 266,870" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/f134e17596420f64f09a40f13612e478bbf2bf59/data/recap-2026-ar.png" width="100%" alt="الإصدارات 322 · المشاريع 57 · منشورات Telegram 181 · المشاهدات حسب شهر النشر 266,889" />
 </details>
 
 <details><summary dir="rtl"><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4a9717167ef2ed044b234e448a31c0ab2e83d904/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/f134e17596420f64f09a40f13612e478bbf2bf59/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,747" />
 </details>
+
+<sub>آخر إحصاء كامل</sub>
 
 <table align="center">
   <tr><th colspan="2">أحدث التقييمات</th></tr>
