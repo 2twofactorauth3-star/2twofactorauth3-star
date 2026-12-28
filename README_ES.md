@@ -15,7 +15,7 @@
 
 <!-- metrics -->
 <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/c5044132922f66c290d4be7cff36a8d9adbe6a6e/data/overview-es.png" width="100%" alt="Descargas 15 957+ · Visualizaciones ≈474 512 · ★ 4,9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Publicación más vista</a></sub>　<img src="https://komarev.com/ghpvc/?username=hPlugin&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Publicación más vista</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
