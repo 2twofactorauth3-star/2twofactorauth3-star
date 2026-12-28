@@ -22,24 +22,22 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/overview-fr.png" width="100%" alt="Téléchargements 16 042+ · SpigotMC.org 6 469 (+14) · Modrinth 4 710 (+16) · SpigotMC.ru 3 869 (—) · GitHub 989 (+89) · BuiltByBit 5 (—) · Vues estimées 881 375 (+5 484) · Compteurs publics · Telegram 355 134 (+770), SpigotMC.ru 120 521 (+1 047), BuiltByBit 120 (—) · Selon les téléchargements · SpigotMC.org 215 633 (+433), Modrinth 157 000 (+467), GitHub 32 967 (+2 767) · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/overview-fr.png" width="100%" alt="Téléchargements 16 047+ · SpigotMC.org 6 473 (+18) · Modrinth 4 711 (+17) · SpigotMC.ru 3 869 (+3) · GitHub 989 (+89) · BuiltByBit 5 (—) · Vues estimées 881 721 (+5 830) · Compteurs publics · Telegram 355 154 (+790), SpigotMC.ru 120 680 (+1 206), BuiltByBit 120 (—) · Selon les téléchargements · SpigotMC.org 215 767 (+567), Modrinth 157 033 (+500), GitHub 32 967 (+2 767) · ★ 4,9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">Publication la plus vue</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Vues+du+profil&amp;color=885100&amp;style=flat-square" alt="Vues du profil" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>Depuis le début</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/recap-all-fr.png" width="100%" alt="Versions publiées 441 · Projets 67 · Publications Telegram 297 · Vues par mois de publication 355 134" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-all-fr.png" width="100%" alt="Versions publiées 442 · Projets 68 · Publications Telegram 297 · Vues par mois de publication 355 154" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/recap-2026-fr.png" width="100%" alt="Versions publiées 324 · Projets 57 · Publications Telegram 182 · Vues par mois de publication 267 288" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-2026-fr.png" width="100%" alt="Versions publiées 325 · Projets 58 · Publications Telegram 182 · Vues par mois de publication 267 308" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/39c16cfc68ab4ff958754d7c5929436db24f060f/data/recap-2025-fr.png" width="100%" alt="Versions publiées 117 · Projets 25 · Publications Telegram 115 · Vues par mois de publication 87 846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-2025-fr.png" width="100%" alt="Versions publiées 117 · Projets 25 · Publications Telegram 115 · Vues par mois de publication 87 846" />
 </details>
-
-<sub>Dernier relevé complet</sub>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=Derniers+avis" alt="Derniers avis" /></th></tr>
@@ -112,11 +110,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Date</th><th width="35%">Projet</th><th width="25%">Version</th><th width="20%">Plateforme</th></tr>
+  <tr><td>28/12/2026</td><td><strong>hPillars</strong></td><td><a href="https://spigotmc.ru/resources/hpillars-gibkij-i-kastomiziruemyj-plagin-na-ivent-stolby.6350/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/"><code>v2.3.3</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
   <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
-  <tr><td>27/12/2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/hPlugin/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
 </table>
 <!-- /releases -->
 
