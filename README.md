@@ -1,12 +1,14 @@
 <p align="center" dir="ltr"><strong>English</strong> · <a href="./README_RU.md">Русский</a> · <a href="./README_AR.md">العربية</a> · <a href="./README_ES.md">Español</a> · <a href="./README_ZH.md">中文</a> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/e571d0b10ad854e268a5733219b0a2902f21570a/brand/profile.svg" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
-<p align="center">
-  <strong>Java developer · Minecraft plugins & server software</strong><br />
-  5 years of Java · 1 year of Python
-</p>
+
+<p align="center"><strong>Java developer · Minecraft plugins & server software</strong></p>
+
+<!-- experience -->
+<p align="center">Java 5 yrs · TypeScript 5 yrs · JavaScript 5 yrs · Python 2 yrs · C# 7 mo · Go 3 mo · Luau 3 mo · Rust 2 mo · C++ 2 mo</p>
+<!-- /experience -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=150%2B+plugins&amp;background=202731" alt="150+ plugins" />

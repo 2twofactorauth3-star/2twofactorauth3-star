@@ -1,9 +1,14 @@
 <p align="center" dir="ltr"><a href="./README.md">English</a> · <a href="./README_RU.md">Русский</a> · <a href="./README_AR.md">العربية</a> · <a href="./README_ES.md">Español</a> · <strong>中文</strong> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/e571d0b10ad854e268a5733219b0a2902f21570a/brand/profile.svg" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
-<p align="center"><strong>Java 开发者 · Minecraft 插件与服务端开发</strong><br />5 年 Java 开发经验 · 1 年 Python 开发经验</p>
+
+<p align="center"><strong>Java 开发者 · Minecraft 插件与服务端开发</strong></p>
+
+<!-- experience -->
+<p align="center">Java 5年 · TypeScript 5年 · JavaScript 5年 · Python 2年 · C# 7个月 · Go 3个月 · Luau 3个月 · Rust 2个月 · C++ 2个月</p>
+<!-- /experience -->
 
 <p align="center"><strong><span dir="ltr">150+</span> 款插件</strong>　 · 　<strong><span dir="ltr">7+</span> 个网站</strong>　 · 　<strong><span dir="ltr">10+</span> 款应用</strong></p>
 

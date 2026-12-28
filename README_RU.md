@@ -1,12 +1,14 @@
 <p align="center" dir="ltr"><a href="./README.md">English</a> · <strong>Русский</strong> · <a href="./README_AR.md">العربية</a> · <a href="./README_ES.md">Español</a> · <a href="./README_ZH.md">中文</a> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/e571d0b10ad854e268a5733219b0a2902f21570a/brand/profile.svg" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
-<p align="center">
-  <strong>Java-разработчик · Плагины и серверные ядра Minecraft</strong><br />
-  5 лет с Java · 1 год с Python
-</p>
+
+<p align="center"><strong>Java-разработчик · Плагины и серверные ядра Minecraft</strong></p>
+
+<!-- experience -->
+<p align="center">Java 5 лет · TypeScript 5 лет · JavaScript 5 лет · Python 2 года · C# 7 мес. · Go 3 мес. · Luau 3 мес. · Rust 2 мес. · C++ 2 мес.</p>
+<!-- /experience -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=150%2B+%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2&amp;background=202731" alt="150+ плагинов" />

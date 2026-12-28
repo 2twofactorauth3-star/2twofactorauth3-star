@@ -1,9 +1,14 @@
 <p align="center" dir="ltr"><a href="./README.md">English</a> · <a href="./README_RU.md">Русский</a> · <strong>العربية</strong> · <a href="./README_ES.md">Español</a> · <a href="./README_ZH.md">中文</a> · <a href="./README_FR.md">Français</a></p>
 
 <p align="center">
-  <img src="https://gist.githubusercontent.com/hPlugin/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/banner.gif" width="100%" alt="He3HaukaX · hPlugin" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/e571d0b10ad854e268a5733219b0a2902f21570a/brand/profile.svg" width="100%" alt="He3HaukaX · hPlugin" />
 </p>
-<p align="center" dir="rtl"><strong>مطوّر Java · إضافات Minecraft وبرمجيات الخوادم</strong><br />خمس سنوات من الخبرة في Java وسنة في Python</p>
+
+<p align="center" dir="rtl"><strong>مطوّر Java · إضافات Minecraft وبرمجيات الخوادم</strong></p>
+
+<!-- experience -->
+<p align="center" dir="rtl">Java 5 سنوات · TypeScript 5 سنوات · JavaScript 5 سنوات · Python سنتان · C# 7 أشهر · Go 3 أشهر · Luau 3 أشهر · Rust شهران · C++ شهران</p>
+<!-- /experience -->
 
 <p align="center" dir="rtl"><strong><span dir="ltr">150+</span> إضافة</strong>　 · 　<strong><span dir="ltr">7+</span> مواقع</strong>　 · 　<strong><span dir="ltr">10+</span> تطبيقات</strong></p>
 
