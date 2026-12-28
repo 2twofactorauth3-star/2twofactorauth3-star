@@ -7,7 +7,10 @@
 <p align="center"><strong>Desarrollador Java · Plugins y servidores de Minecraft</strong></p>
 
 <!-- experience -->
-<p align="center">Java 5 años · TypeScript 5 años · JavaScript 5 años · Python 2 años · C# 7 meses · Go 3 meses · Luau 3 meses · Rust 2 meses · C++ 2 meses</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-es-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-es.png" width="100%" alt="Java 5 años · TypeScript 5 años · JavaScript 5 años · Python 2 años · C# 7 meses · Go 3 meses · Luau 3 meses · Rust 2 meses · C++ 2 meses" />
+</picture>
 <!-- /experience -->
 
 <p align="center">  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=186&amp;height=36&amp;size=13&amp;center=true&amp;background=202731&amp;color=FDBE00&amp;lines=150%2B+plugins" alt="150+ plugins" />

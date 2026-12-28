@@ -7,7 +7,10 @@
 <p align="center"><strong>Java 开发者 · Minecraft 插件与服务端开发</strong></p>
 
 <!-- experience -->
-<p align="center">Java 5年 · TypeScript 5年 · JavaScript 5年 · Python 2年 · C# 7个月 · Go 3个月 · Luau 3个月 · Rust 2个月 · C++ 2个月</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-zh-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-zh.png" width="100%" alt="Java 5年 · TypeScript 5年 · JavaScript 5年 · Python 2年 · C# 7个月 · Go 3个月 · Luau 3个月 · Rust 2个月 · C++ 2个月" />
+</picture>
 <!-- /experience -->
 
 <p align="center"><strong><span dir="ltr">150+</span> 款插件</strong>　 · 　<strong><span dir="ltr">7+</span> 个网站</strong>　 · 　<strong><span dir="ltr">10+</span> 款应用</strong></p>

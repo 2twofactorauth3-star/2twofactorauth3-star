@@ -7,7 +7,10 @@
 <p align="center" dir="rtl"><strong>مطوّر Java · إضافات Minecraft وبرمجيات الخوادم</strong></p>
 
 <!-- experience -->
-<p align="center" dir="rtl">Java 5 سنوات · TypeScript 5 سنوات · JavaScript 5 سنوات · Python سنتان · C# 7 أشهر · Go 3 أشهر · Luau 3 أشهر · Rust شهران · C++ شهران</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-ar-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-ar.png" width="100%" alt="Java 5 سنوات · TypeScript 5 سنوات · JavaScript 5 سنوات · Python سنتان · C# 7 أشهر · Go 3 أشهر · Luau 3 أشهر · Rust شهران · C++ شهران" />
+</picture>
 <!-- /experience -->
 
 <p align="center" dir="rtl"><strong><span dir="ltr">150+</span> إضافة</strong>　 · 　<strong><span dir="ltr">7+</span> مواقع</strong>　 · 　<strong><span dir="ltr">10+</span> تطبيقات</strong></p>

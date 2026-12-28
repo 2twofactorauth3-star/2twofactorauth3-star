@@ -7,7 +7,10 @@
 <p align="center"><strong>Java developer · Minecraft plugins & server software</strong></p>
 
 <!-- experience -->
-<p align="center">Java 5 yrs · TypeScript 5 yrs · JavaScript 5 yrs · Python 2 yrs · C# 7 mo · Go 3 mo · Luau 3 mo · Rust 2 mo · C++ 2 mo</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-en-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-en.png" width="100%" alt="Java 5 yrs · TypeScript 5 yrs · JavaScript 5 yrs · Python 2 yrs · C# 7 mo · Go 3 mo · Luau 3 mo · Rust 2 mo · C++ 2 mo" />
+</picture>
 <!-- /experience -->
 
 <p align="center">

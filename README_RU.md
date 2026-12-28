@@ -7,7 +7,10 @@
 <p align="center"><strong>Java-разработчик · Плагины и серверные ядра Minecraft</strong></p>
 
 <!-- experience -->
-<p align="center">Java 5 лет · TypeScript 5 лет · JavaScript 5 лет · Python 2 года · C# 7 мес. · Go 3 мес. · Luau 3 мес. · Rust 2 мес. · C++ 2 мес.</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-ru-mobile.png" />
+  <img src="https://raw.githubusercontent.com/hPlugin/profile-stats/ec317f761acae42d1fdc9e3a20573d8e27323f85/data/experience-ru.png" width="100%" alt="Java 5 лет · TypeScript 5 лет · JavaScript 5 лет · Python 2 года · C# 7 мес. · Go 3 мес. · Luau 3 мес. · Rust 2 мес. · C++ 2 мес." />
+</picture>
 <!-- /experience -->
 
 <p align="center">
