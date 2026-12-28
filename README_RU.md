@@ -14,59 +14,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=13&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=160&amp;height=36&amp;lines=10%2B+%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9&amp;background=202731" alt="10+ приложений" />
 </p>
 
-<!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-ru.png" width="100%" alt="Скачивания 15 942+ · Просмотры ≈474 341 · ★ 4,9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
-<!-- /metrics -->
-
 <p align="center">
   <a href="https://t.me/he3haukaX"><strong>Обсудить проект</strong></a> · <a href="https://t.me/hplugin">Релизы hPlugin</a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B" alt="Избранные проекты" /></picture></h2>
-
-Разрабатываю плагины, сайты и приложения. Для Minecraft создал в том числе закрытый форк **Leaf**. Работал с сервером с онлайном **около 500 игроков**, сейчас помогаю проектам на **100–200 игроков**.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
-      <p>Визуальные эффекты для Minecraft со встроенным тестом FPS и автоподбором настроек графики.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
-      <p>Защита регионов с гибкими лимитами приватов и оптимизированными проверками прав.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hairdrops-1-21-26-x-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/">hAirdrops</a></strong> · <code>События</code>
-      <p>Конструктор аирдропов с расписанием, этапами, боссами, схематиками и наградами.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hstaffwork-hpvp-papi-luckperms-litebans-i-mnogo-chego-eschjo-podderzhivaetsja.5089/">hStaffWork</a></strong> · <code>Модерация</code>
-      <p>Веб-панель для учёта смен, проверок игроков и статистики модераторов.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hzamokevent-uzhe-izvestnyj-vsem-plagin-na-zamok-no-s-novymi-fichami.5993/">hZamokEvent</a></strong> · <code>PvP</code>
-      <p>Осада замка в несколько этапов с захватом точек, рейтингом игроков и наградами.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hsocialbotsrewards-plagin-na-nagradu-za-podpisku-na-tgk-dsk-i-vk-gruppy.4495/">hSocialBotsRewards</a></strong> · <code>Боты</code>
-      <p>Игровые награды за подписку на сообщества в Telegram, Discord и VK.</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
-  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
-  <br /><sub>Кадры из игры и возможности плагинов. Нажмите на GIF, чтобы открыть галерею на Modrinth.</sub>
-</p>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" alt="Динамика скачиваний" /></picture></h2>
+<!-- metrics -->
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-ru.png" width="100%" alt="Скачивания 15 942+ · Просмотры ≈474 341 · ★ 4,9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
+<!-- /metrics -->
 
 <!-- graph -->
 <h3>За всё время</h3>
@@ -108,6 +63,47 @@
 </table>
 <!-- /graph -->
 
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B" alt="Избранные проекты" /></picture></h2>
+
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
+      <p>Тест FPS и автоподбор графики.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
+      <p>Защита регионов и лимиты приватов.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hairdrops-1-21-26-x-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/">hAirdrops</a></strong> · <code>События</code>
+      <p>Аирдропы с боссами, схемами и наградами.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hstaffwork-hpvp-papi-luckperms-litebans-i-mnogo-chego-eschjo-podderzhivaetsja.5089/">hStaffWork</a></strong> · <code>Модерация</code>
+      <p>Панель смен и проверок модераторов.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hzamokevent-uzhe-izvestnyj-vsem-plagin-na-zamok-no-s-novymi-fichami.5993/">hZamokEvent</a></strong> · <code>PvP</code>
+      <p>Осады замка с рейтингом игроков.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hsocialbotsrewards-plagin-na-nagradu-za-podpisku-na-tgk-dsk-i-vk-gruppy.4495/">hSocialBotsRewards</a></strong> · <code>Боты</code>
+      <p>Награды за подписки на Telegram, Discord и VK.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+</p>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" alt="Последние релизы" /></picture></h2>
 
 <!-- releases -->
@@ -128,11 +124,8 @@
   <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
 </p>
 
-**Minecraft** · Paper, Folia, Spigot, Bukkit, Leaf, Fabric<br />
-**Прокси** · Velocity, BungeeCord, Waterfall, NullCordX
-
 <details>
-<summary><strong>Весь стек по категориям</strong></summary>
+<summary><strong>Технологии</strong></summary>
 
 | Направление | Технологии |
 | :--- | :--- |
@@ -150,9 +143,3 @@
 | Разработка и развёртывание | `Git` · `GitHub Actions` · `Docker` · `Docker Compose` |
 
 </details>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0+%D0%BD%D0%B0+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0+%D0%BD%D0%B0+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7" alt="Разработка на заказ" /></picture></h2>
-
-Создаю игровые механики, связываю плагины с внешними сервисами и оптимизирую серверы. Для оценки проекта пришлите версию Minecraft, название ядра и коротко опишите, как должна работать механика.
-
-**[Написать в Telegram ↗](https://t.me/he3haukaX)**

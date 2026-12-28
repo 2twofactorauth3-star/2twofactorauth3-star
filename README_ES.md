@@ -9,59 +9,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=186&amp;height=36&amp;size=13&amp;center=true&amp;background=202731&amp;color=FDBE00&amp;lines=7%2B+sitios+web" alt="7+ sitios web" />
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=186&amp;height=36&amp;size=13&amp;center=true&amp;background=202731&amp;color=FDBE00&amp;lines=10%2B+aplicaciones" alt="10+ aplicaciones" /></p>
 
-<!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-es.png" width="100%" alt="Descargas 15 942+ · Visualizaciones ≈474 341 · ★ 4,9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Publicación más vista</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
-<!-- /metrics -->
-
 <p align="center">
   <a href="https://t.me/he3haukaX"><strong>Hablemos de tu proyecto</strong></a> · <a href="https://t.me/hplugin">Novedades de hPlugin</a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=Proyectos+destacados" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=Proyectos+destacados" alt="Proyectos destacados" /></picture></h2>
-
-Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servidor con **unos 500 jugadores simultáneos** y ahora colaboro con comunidades de **100 a 200 jugadores en línea**. También desarrollé una versión privada basada en **Leaf**.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
-      <p>Efectos visuales para Minecraft con una prueba de FPS dentro del juego y ajuste automático de gráficos.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
-      <p>Protección de regiones con límites configurables de terreno y comprobaciones de permisos optimizadas.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hairdrops-1-21-26-x-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/">hAirdrops</a></strong> · <code>Eventos</code>
-      <p>Programa entregas aéreas con fases, jefes, estructuras y botín personalizados.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hstaffwork-hpvp-papi-luckperms-litebans-i-mnogo-chego-eschjo-podderzhivaetsja.5089/">hStaffWork</a></strong> · <code>Moderación</code>
-      <p>Panel web para gestionar los turnos del equipo, las revisiones de jugadores y las estadísticas de moderación.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hzamokevent-uzhe-izvestnyj-vsem-plagin-na-zamok-no-s-novymi-fichami.5993/">hZamokEvent</a></strong> · <code>PvP</code>
-      <p>Asedio a un castillo por fases con puntos de captura, clasificación de jugadores y recompensas.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hsocialbotsrewards-plagin-na-nagradu-za-podpisku-na-tgk-dsk-i-vk-gruppy.4495/">hSocialBotsRewards</a></strong> · <code>Bots</code>
-      <p>Recompensas dentro del juego por unirse a comunidades de Telegram, Discord y VK.</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
-  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
-  <br /><sub>Capturas del juego y funciones de los plugins. Pulsa en un GIF para abrir la galería en Modrinth.</sub>
-</p>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=Descargas" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=Descargas" alt="Descargas" /></picture></h2>
+<!-- metrics -->
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-es.png" width="100%" alt="Descargas 15 942+ · Visualizaciones ≈474 341 · ★ 4,9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Publicación más vista</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
+<!-- /metrics -->
 
 <!-- graph -->
 <h3>Todo el período</h3>
@@ -103,6 +58,47 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
 </table>
 <!-- /graph -->
 
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=Proyectos+destacados" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=Proyectos+destacados" alt="Proyectos destacados" /></picture></h2>
+
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
+      <p>Prueba de FPS y ajuste automático de gráficos.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
+      <p>Protección de regiones y límites de parcelas.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hairdrops-1-21-26-x-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/">hAirdrops</a></strong> · <code>Eventos</code>
+      <p>Entregas aéreas con jefes, estructuras y premios.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hstaffwork-hpvp-papi-luckperms-litebans-i-mnogo-chego-eschjo-podderzhivaetsja.5089/">hStaffWork</a></strong> · <code>Moderación</code>
+      <p>Turnos de moderación y controles de jugadores.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hzamokevent-uzhe-izvestnyj-vsem-plagin-na-zamok-no-s-novymi-fichami.5993/">hZamokEvent</a></strong> · <code>PvP</code>
+      <p>Asedios a castillos con clasificación.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hsocialbotsrewards-plagin-na-nagradu-za-podpisku-na-tgk-dsk-i-vk-gruppy.4495/">hSocialBotsRewards</a></strong> · <code>Bots</code>
+      <p>Premios por seguir canales en Telegram, Discord y VK.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+</p>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=%C3%9Altimas+versiones" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=%C3%9Altimas+versiones" alt="Últimas versiones" /></picture></h2>
 
 <!-- releases -->
@@ -123,9 +119,6 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
   <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
 </p>
 
-**Minecraft** · Paper, Folia, Spigot, Bukkit, Leaf, Fabric<br />
-**Proxies** · Velocity, BungeeCord, Waterfall, NullCordX
-
 <details>
 <summary><strong>Todas las tecnologías por categoría</strong></summary>
 
@@ -145,9 +138,3 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
 | Desarrollo y despliegue | `Git` · `GitHub Actions` · `Docker` · `Docker Compose` |
 
 </details>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=Desarrollo+a+medida" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=Desarrollo+a+medida" alt="Desarrollo a medida" /></picture></h2>
-
-Creo mecánicas de juego, conecto plugins con servicios externos y optimizo servidores. Para pedir un presupuesto, envíame la versión de Minecraft, el software del servidor y una breve descripción de cómo debería funcionar la mecánica.
-
-**[Escríbeme por Telegram ↗](https://t.me/he3haukaX)**

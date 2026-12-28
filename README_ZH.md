@@ -7,59 +7,14 @@
 
 <p align="center"><strong><span dir="ltr">150+</span> 款插件</strong>　 · 　<strong><span dir="ltr">7+</span> 个网站</strong>　 · 　<strong><span dir="ltr">10+</span> 款应用</strong></p>
 
-<!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-zh.png" width="100%" alt="下载量 15,942+ · 浏览量 ≈474,341 · ★ 4.9/5" />
-<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
-<!-- /metrics -->
-
 <p align="center">
   <a href="https://t.me/he3haukaX"><strong>洽谈项目</strong></a> · <a href="https://t.me/hplugin">hPlugin 更新动态</a>
 </p>
 
-<h2 dir="ltr">精选项目</h2>
-
-我开发 Minecraft 插件、网站和应用。曾参与维护一个**约 500 人同时在线**的服务器，目前为**同时在线人数在 100 到 200 之间**的社区开发功能。我还基于 **Leaf** 开发了一个未公开的服务端分支。
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
-      <p>Minecraft 视觉效果模组，支持游戏内帧率测试与画面设置自动优化。</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
-      <p>提供区域保护、可配置的领地数量限制和优化的权限检查。</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hairdrops-1-21-26-x-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/">hAirdrops</a></strong> · <code>活动</code>
-      <p>可定时投放空投，自定义活动阶段、首领、建筑蓝图和战利品。</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hstaffwork-hpvp-papi-luckperms-litebans-i-mnogo-chego-eschjo-podderzhivaetsja.5089/">hStaffWork</a></strong> · <code>管理</code>
-      <p>通过网页面板查看管理团队的值班安排、玩家检查记录和管理统计。</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hzamokevent-uzhe-izvestnyj-vsem-plagin-na-zamok-no-s-novymi-fichami.5993/">hZamokEvent</a></strong> · <code>PvP</code>
-      <p>多阶段城堡攻防活动，包含据点争夺、玩家排名和奖励。</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/hsocialbotsrewards-plagin-na-nagradu-za-podpisku-na-tgk-dsk-i-vk-gruppy.4495/">hSocialBotsRewards</a></strong> · <code>机器人</code>
-      <p>玩家加入 Telegram、Discord 或 VK 社群后，可在游戏内领取奖励。</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
-  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
-  <br /><sub>游戏截图与插件功能展示。点击动图即可在 Modrinth 查看完整图库。</sub>
-</p>
-
-<h2 dir="ltr">下载趋势</h2>
+<!-- metrics -->
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-zh.png" width="100%" alt="下载量 15,942+ · 浏览量 ≈474,341 · ★ 4.9/5" />
+<p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
+<!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
@@ -101,6 +56,47 @@
 </table>
 <!-- /graph -->
 
+<h2 dir="ltr">精选项目</h2>
+
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/2twofactorauth3-star/ToolVisuals">ToolVisuals</a></strong> · <code>Fabric</code>
+      <p>帧率测试与画质自动优化。</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/2twofactorauth3-star/WorldGuard-fork-hplugin">WorldGuardFork</a></strong> · <code>Paper · Folia</code>
+      <p>区域保护与领地数量限制。</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hairdrops-1-21-26-x-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/">hAirdrops</a></strong> · <code>活动</code>
+      <p>含首领战、建筑蓝图和奖励的空投。</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hstaffwork-hpvp-papi-luckperms-litebans-i-mnogo-chego-eschjo-podderzhivaetsja.5089/">hStaffWork</a></strong> · <code>管理</code>
+      <p>管理团队排班与玩家检查。</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hzamokevent-uzhe-izvestnyj-vsem-plagin-na-zamok-no-s-novymi-fichami.5993/">hZamokEvent</a></strong> · <code>PvP</code>
+      <p>城堡攻防战与玩家排名。</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://spigotmc.ru/resources/hsocialbotsrewards-plagin-na-nagradu-za-podpisku-na-tgk-dsk-i-vk-gruppy.4495/">hSocialBotsRewards</a></strong> · <code>机器人</code>
+      <p>关注 Telegram、Discord 和 VK 即可获得奖励。</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://modrinth.com/plugin/hcaptureevent/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hCaptureEvent.gif" alt="hCaptureEvent" /></a>
+  <a href="https://modrinth.com/plugin/henderchest/gallery"><img width="49%" src="https://gist.githubusercontent.com/2twofactorauth3-star/d191073982dc6eac436be199d1fb4da4/raw/484d5bae29bb23cdb4f44eeebaebea08e04bc97e/hEnderChest.gif" alt="hEnderChest" /></a>
+</p>
+
 <h2 dir="ltr">最新版本</h2>
 
 <!-- releases -->
@@ -121,9 +117,6 @@
   <img height="42" src="https://skillicons.dev/icons?i=maven,gradle,docker,githubactions,git,mysql,postgres,sqlite,redis&amp;theme=dark" alt="Maven, Gradle, Docker, GitHub Actions, Git, MySQL, PostgreSQL, SQLite, Redis" />
 </p>
 
-**Minecraft** · Paper, Folia, Spigot, Bukkit, Leaf, Fabric<br />
-**代理服务器** · Velocity, BungeeCord, Waterfall, NullCordX
-
 <details>
 <summary><strong>按类别查看完整技术栈</strong></summary>
 
@@ -143,9 +136,3 @@
 | 开发与部署 | `Git` · `GitHub Actions` · `Docker` · `Docker Compose` |
 
 </details>
-
-<h2 dir="ltr">定制开发</h2>
-
-我提供游戏机制定制、插件与外部服务对接以及服务器优化。需要报价时，请提供 Minecraft 版本、服务端核心名称，并简要说明希望玩家在游戏中实现的操作。
-
-**[通过 Telegram 联系我 ↗](https://t.me/he3haukaX)**
