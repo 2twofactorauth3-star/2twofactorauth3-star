@@ -11,7 +11,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong><span dir="ltr">15 924+</span> descargas</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong><span dir="ltr">15 937+</span> descargas</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   Recursos publicados <strong dir="ltr">67</strong> · Reseñas <strong dir="ltr">162</strong> · Valoraciones <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4,9/5</strong>
 </p>
 
@@ -90,26 +90,26 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=Descargas" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=Descargas" alt="Descargas" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/downloads-es.png" width="100%" alt="Descargas en 30 días" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/downloads-es.png" width="100%" alt="Descargas en 30 días" />
 <p><sub>Los recursos con el mismo nombre se cuentan una sola vez. Las reseñas y valoraciones proceden de ambos sitios de Spigot. Las reseñas se muestran en su idioma original.</sub></p>
 
 <h3>Actividad de lanzamientos · 30 días</h3>
 
-<p align="center">Lanzamientos <strong dir="ltr">26</strong> · Proyectos <strong dir="ltr">11</strong> · Días con lanzamientos <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/releases.png" width="100%" alt="Actividad de lanzamientos · 30 días" />
+<p align="center">Lanzamientos <strong dir="ltr">27</strong> · Proyectos <strong dir="ltr">11</strong> · Días con lanzamientos <strong dir="ltr">10</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/releases.png" width="100%" alt="Actividad de lanzamientos · 30 días" />
 
-<h3>Vistas públicas · <strong dir="ltr">≈473 838</strong></h3>
+<h3>Vistas públicas · <strong dir="ltr">≈474 241</strong></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 364</strong><br />
-      Publicaciones <strong dir="ltr">296</strong> · Suscriptores <strong dir="ltr">≈3 860</strong><br />
-      Promedio por publicación <strong dir="ltr">≈1 197</strong><br />
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 564</strong><br />
+      Publicaciones <strong dir="ltr">296</strong> · Suscriptores <strong dir="ltr">≈3 870</strong><br />
+      Promedio por publicación <strong dir="ltr">≈1 198</strong><br />
       <a href="https://t.me/hplugin/601">Publicación más vista</a> <strong dir="ltr">≈4 530</strong>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 474</strong><br />
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 677</strong><br />
       Páginas de recursos <strong dir="ltr">61</strong><br />
       GitHub · Estrellas <strong dir="ltr">13</strong><br />
       Modrinth · Seguimientos de proyectos <strong dir="ltr">7</strong>
@@ -120,6 +120,33 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
 <p><sub>Solo se suman las vistas de publicaciones de Telegram y recursos de SpigotMC.ru. Telegram redondea las cifras. Se incluyen visitas repetidas.</sub></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
+
+<h3>Resumen anual · Todo el período</h3>
+
+<p align="center">🟨 Lanzamientos <strong dir="ltr">433</strong> · 🟩 Publicaciones en Telegram <strong dir="ltr">296</strong> · 🟦 Contribuciones en GitHub <strong dir="ltr">46</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-all.png" width="100%" alt="Actividad mensual · Todo el período" />
+<p align="center">Proyectos <strong dir="ltr">67</strong> · Días con lanzamientos <strong dir="ltr">247</strong> · Días de actividad en GitHub <strong dir="ltr">12</strong><br />
+Vistas acumuladas de estas publicaciones <strong dir="ltr">≈354 564</strong> · Más lanzamientos <strong dir="ltr">hAirdrops · 51</strong>
+</p>
+
+<details><summary><strong>2026</strong> · Lanzamientos 316 · Proyectos 57</summary>
+<p align="center">🟨 Lanzamientos <strong dir="ltr">316</strong> · 🟩 Publicaciones en Telegram <strong dir="ltr">181</strong> · 🟦 Contribuciones en GitHub <strong dir="ltr">46</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2026.png" width="100%" alt="Actividad mensual · 2026" />
+<p align="center">Proyectos <strong dir="ltr">57</strong> · Proyectos nuevos <strong dir="ltr">42</strong> · Días con lanzamientos <strong dir="ltr">169</strong> · Días de actividad en GitHub <strong dir="ltr">12</strong><br />
+Vistas acumuladas de estas publicaciones <strong dir="ltr">≈266 817</strong> · Más lanzamientos <strong dir="ltr">hAirdrops · 51</strong>
+<br /><sub>Aumento de descargas <strong dir="ltr">+22</strong> · <span dir="ltr">27/12/2026 – 28/12/2026</span></sub>
+</p>
+</details>
+
+<details><summary><strong>2025</strong> · Lanzamientos 117 · Proyectos 25</summary>
+<p align="center">🟨 Lanzamientos <strong dir="ltr">117</strong> · 🟩 Publicaciones en Telegram <strong dir="ltr">115</strong> · 🟦 Contribuciones en GitHub <strong dir="ltr">0</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2025.png" width="100%" alt="Actividad mensual · 2025" />
+<p align="center">Proyectos <strong dir="ltr">25</strong> · Proyectos nuevos <strong dir="ltr">25</strong> · Días con lanzamientos <strong dir="ltr">78</strong> · Días de actividad en GitHub <strong dir="ltr">0</strong><br />
+Vistas acumuladas de estas publicaciones <strong dir="ltr">≈87 747</strong> · Más lanzamientos <strong dir="ltr">hZevsEvent · 15</strong>
+</p>
+</details>
+
+<p><sub><strong>2027</strong> · El seguimiento empieza el 1 de enero</sub></p>
 <!-- /graph -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=FDBE00&amp;lines=%C3%9Altimas+versiones" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;duration=1&amp;pause=1000&amp;vCenter=true&amp;repeat=false&amp;width=460&amp;height=38&amp;size=21&amp;color=885100&amp;lines=%C3%9Altimas+versiones" alt="Últimas versiones" /></picture></h2>
@@ -127,7 +154,7 @@ Desarrollo plugins de Minecraft, sitios web y aplicaciones. Trabajé en un servi
 <!-- releases -->
 <table>
   <tr><th width="20%">Fecha</th><th width="35%">Proyecto</th><th width="25%">Versión</th><th width="20%">Plataforma</th></tr>
-  <tr><td>27/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.2"><code>v0.9.2</code></a></td><td>GitHub</td></tr>
+  <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20/12/2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>

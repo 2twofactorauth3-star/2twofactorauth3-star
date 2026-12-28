@@ -16,7 +16,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong><span dir="ltr">15,924+</span> downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong><span dir="ltr">15,937+</span> downloads</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   Published resources <strong dir="ltr">67</strong> · Reviews <strong dir="ltr">162</strong> · Ratings <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4.9/5</strong>
 </p>
 
@@ -95,26 +95,26 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Download+history" alt="Download history" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/downloads.png" width="100%" alt="Total downloads over 30 days" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/downloads.png" width="100%" alt="Total downloads over 30 days" />
 <p><sub>Resources with the same name count once. Ratings and reviews come from both Spigot sites. Reviews appear in their original language.</sub></p>
 
 <h3>Release activity · 30 days</h3>
 
-<p align="center">Releases <strong dir="ltr">26</strong> · Projects <strong dir="ltr">11</strong> · Release days <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/releases.png" width="100%" alt="Release activity · 30 days" />
+<p align="center">Releases <strong dir="ltr">27</strong> · Projects <strong dir="ltr">11</strong> · Release days <strong dir="ltr">10</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/releases.png" width="100%" alt="Release activity · 30 days" />
 
-<h3>Public views · <strong dir="ltr">≈473,838</strong></h3>
+<h3>Public views · <strong dir="ltr">≈474,241</strong></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354,364</strong><br />
-      Posts <strong dir="ltr">296</strong> · Subscribers <strong dir="ltr">≈3,860</strong><br />
-      Average per post <strong dir="ltr">≈1,197</strong><br />
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354,564</strong><br />
+      Posts <strong dir="ltr">296</strong> · Subscribers <strong dir="ltr">≈3,870</strong><br />
+      Average per post <strong dir="ltr">≈1,198</strong><br />
       <a href="https://t.me/hplugin/601">Most viewed post</a> <strong dir="ltr">≈4,530</strong>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119,474</strong><br />
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119,677</strong><br />
       Resource pages <strong dir="ltr">61</strong><br />
       GitHub · Stars <strong dir="ltr">13</strong><br />
       Modrinth · Project follows <strong dir="ltr">7</strong>
@@ -125,6 +125,33 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 <p><sub>Telegram post views and SpigotMC.ru resource views only. Telegram rounds counts. Repeat views are included.</sub></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Profile+views&amp;color=885100&amp;style=flat-square" alt="Profile views" /></p>
+
+<h3>Year in review · All time</h3>
+
+<p align="center">🟨 Releases <strong dir="ltr">433</strong> · 🟩 Telegram posts <strong dir="ltr">296</strong> · 🟦 GitHub contributions <strong dir="ltr">46</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-all.png" width="100%" alt="Monthly activity · All time" />
+<p align="center">Projects <strong dir="ltr">67</strong> · Release days <strong dir="ltr">247</strong> · Active days on GitHub <strong dir="ltr">12</strong><br />
+Views to date on these posts <strong dir="ltr">≈354,564</strong> · Most releases <strong dir="ltr">hAirdrops · 51</strong>
+</p>
+
+<details><summary><strong>2026</strong> · Releases 316 · Projects 57</summary>
+<p align="center">🟨 Releases <strong dir="ltr">316</strong> · 🟩 Telegram posts <strong dir="ltr">181</strong> · 🟦 GitHub contributions <strong dir="ltr">46</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2026.png" width="100%" alt="Monthly activity · 2026" />
+<p align="center">Projects <strong dir="ltr">57</strong> · First releases <strong dir="ltr">42</strong> · Release days <strong dir="ltr">169</strong> · Active days on GitHub <strong dir="ltr">12</strong><br />
+Views to date on these posts <strong dir="ltr">≈266,817</strong> · Most releases <strong dir="ltr">hAirdrops · 51</strong>
+<br /><sub>Download growth <strong dir="ltr">+22</strong> · <span dir="ltr">27 Dec 2026 – 28 Dec 2026</span></sub>
+</p>
+</details>
+
+<details><summary><strong>2025</strong> · Releases 117 · Projects 25</summary>
+<p align="center">🟨 Releases <strong dir="ltr">117</strong> · 🟩 Telegram posts <strong dir="ltr">115</strong> · 🟦 GitHub contributions <strong dir="ltr">0</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2025.png" width="100%" alt="Monthly activity · 2025" />
+<p align="center">Projects <strong dir="ltr">25</strong> · First releases <strong dir="ltr">25</strong> · Release days <strong dir="ltr">78</strong> · Active days on GitHub <strong dir="ltr">0</strong><br />
+Views to date on these posts <strong dir="ltr">≈87,747</strong> · Most releases <strong dir="ltr">hZevsEvent · 15</strong>
+</p>
+</details>
+
+<p><sub><strong>2027</strong> · Tracking starts on 1 January</sub></p>
 <!-- /graph -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=Latest+releases" alt="Latest releases" /></picture></h2>
@@ -132,7 +159,7 @@ I build Minecraft plugins, websites and applications. I’ve worked on a server 
 <!-- releases -->
 <table>
   <tr><th width="20%">Date</th><th width="35%">Project</th><th width="25%">Version</th><th width="20%">Platform</th></tr>
-  <tr><td>27 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.2"><code>v0.9.2</code></a></td><td>GitHub</td></tr>
+  <tr><td>28 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20 Dec 2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>

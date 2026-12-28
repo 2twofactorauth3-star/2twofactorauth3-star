@@ -16,7 +16,7 @@
 
 <!-- metrics -->
 <p align="center">
-  <strong><span dir="ltr">15 924+</span> скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
+  <strong><span dir="ltr">15 937+</span> скачиваний</strong> (<a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a>)<br />
   Опубликовано ресурсов <strong dir="ltr">67</strong> · Отзывы <strong dir="ltr">162</strong> · Оценки <strong dir="ltr">154</strong> · ★ <strong dir="ltr">4,9/5</strong>
 </p>
 
@@ -95,26 +95,26 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0+%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9" alt="Динамика скачиваний" /></picture></h2>
 
 <!-- graph -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/downloads-ru.png" width="100%" alt="Скачивания за 30 дней" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/downloads-ru.png" width="100%" alt="Скачивания за 30 дней" />
 <p><sub>Одноимённые ресурсы считаются один раз. Оценки и отзывы взяты с обеих площадок Spigot. Текст отзывов сохранён в оригинале.</sub></p>
 
 <h3>Активность релизов · 30 дней</h3>
 
-<p align="center">Релизы <strong dir="ltr">26</strong> · Проекты <strong dir="ltr">11</strong> · Дней с релизами <strong dir="ltr">10</strong></p>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/3c90b1c9b1463a8e40567cccb54f3558f4a59dac/data/releases.png" width="100%" alt="Активность релизов · 30 дней" />
+<p align="center">Релизы <strong dir="ltr">27</strong> · Проекты <strong dir="ltr">11</strong> · Дней с релизами <strong dir="ltr">10</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/releases.png" width="100%" alt="Активность релизов · 30 дней" />
 
-<h3>Публичные просмотры · <strong dir="ltr">≈473 838</strong></h3>
+<h3>Публичные просмотры · <strong dir="ltr">≈474 241</strong></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 364</strong><br />
-      Публикации <strong dir="ltr">296</strong> · Подписчики <strong dir="ltr">≈3 860</strong><br />
-      В среднем на пост <strong dir="ltr">≈1 197</strong><br />
+      <strong><a href="https://t.me/hplugin">Telegram · hPlugin</a></strong> · <strong dir="ltr">≈354 564</strong><br />
+      Публикации <strong dir="ltr">296</strong> · Подписчики <strong dir="ltr">≈3 870</strong><br />
+      В среднем на пост <strong dir="ltr">≈1 198</strong><br />
       <a href="https://t.me/hplugin/601">Самый популярный пост</a> <strong dir="ltr">≈4 530</strong>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 474</strong><br />
+      <strong><a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a></strong> · <strong dir="ltr">119 677</strong><br />
       Страницы ресурсов <strong dir="ltr">61</strong><br />
       GitHub · Звёзды <strong dir="ltr">13</strong><br />
       Modrinth · Подписки на проекты <strong dir="ltr">7</strong>
@@ -125,6 +125,33 @@
 <p><sub>Сумма просмотров постов Telegram и страниц ресурсов SpigotMC.ru. Telegram округляет значения. Повторные просмотры учитываются.</sub></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
+
+<h3>Итоги по годам · За всё время</h3>
+
+<p align="center">🟨 Релизы <strong dir="ltr">433</strong> · 🟩 Посты Telegram <strong dir="ltr">296</strong> · 🟦 Вклады на GitHub <strong dir="ltr">46</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-all.png" width="100%" alt="Активность по месяцам · За всё время" />
+<p align="center">Проекты <strong dir="ltr">67</strong> · Дней с релизами <strong dir="ltr">247</strong> · Дней активности на GitHub <strong dir="ltr">12</strong><br />
+Просмотры этих постов на сегодня <strong dir="ltr">≈354 564</strong> · Больше всего релизов <strong dir="ltr">hAirdrops · 51</strong>
+</p>
+
+<details><summary><strong>2026</strong> · Релизы 316 · Проекты 57</summary>
+<p align="center">🟨 Релизы <strong dir="ltr">316</strong> · 🟩 Посты Telegram <strong dir="ltr">181</strong> · 🟦 Вклады на GitHub <strong dir="ltr">46</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2026.png" width="100%" alt="Активность по месяцам · 2026" />
+<p align="center">Проекты <strong dir="ltr">57</strong> · Новые проекты <strong dir="ltr">42</strong> · Дней с релизами <strong dir="ltr">169</strong> · Дней активности на GitHub <strong dir="ltr">12</strong><br />
+Просмотры этих постов на сегодня <strong dir="ltr">≈266 817</strong> · Больше всего релизов <strong dir="ltr">hAirdrops · 51</strong>
+<br /><sub>Прирост скачиваний <strong dir="ltr">+22</strong> · <span dir="ltr">27.12.2026 – 28.12.2026</span></sub>
+</p>
+</details>
+
+<details><summary><strong>2025</strong> · Релизы 117 · Проекты 25</summary>
+<p align="center">🟨 Релизы <strong dir="ltr">117</strong> · 🟩 Посты Telegram <strong dir="ltr">115</strong> · 🟦 Вклады на GitHub <strong dir="ltr">0</strong></p>
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/19ad1493bfe60e6e842e50c561e66f0fe2ee5c43/data/recap-2025.png" width="100%" alt="Активность по месяцам · 2025" />
+<p align="center">Проекты <strong dir="ltr">25</strong> · Новые проекты <strong dir="ltr">25</strong> · Дней с релизами <strong dir="ltr">78</strong> · Дней активности на GitHub <strong dir="ltr">0</strong><br />
+Просмотры этих постов на сегодня <strong dir="ltr">≈87 747</strong> · Больше всего релизов <strong dir="ltr">hZevsEvent · 15</strong>
+</p>
+</details>
+
+<p><sub><strong>2027</strong> · Сбор начнётся 1 января</sub></p>
 <!-- /graph -->
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" /><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=21&amp;duration=1&amp;pause=1000&amp;color=885100&amp;center=false&amp;vCenter=true&amp;repeat=false&amp;width=400&amp;height=38&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B" alt="Последние релизы" /></picture></h2>
@@ -132,7 +159,7 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Дата</th><th width="35%">Проект</th><th width="25%">Версия</th><th width="20%">Площадка</th></tr>
-  <tr><td>27.12.2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v0.9.2"><code>v0.9.2</code></a></td><td>GitHub</td></tr>
+  <tr><td>28.12.2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
   <tr><td>27.12.2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27.12.2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
   <tr><td>20.12.2026</td><td><strong>hAirdrops</strong></td><td><a href="https://spigotmc.ru/resources/hairdrops-1-21-folia-papi-itemsadder-nexo-mythicmobs-i-mnogo-chego-eschjo-podderzhivaetsja.5262/"><code>v4.1.1</code></a></td><td>SpigotMC.ru</td></tr>
