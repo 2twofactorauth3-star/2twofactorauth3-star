@@ -19,21 +19,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-en.png" width="100%" alt="Downloads 15,942+ · Total views ≈474,341 · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-en.png" width="100%" alt="Downloads 15,945+ · Total views ≈474,341 · ★ 4.9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Most viewed post</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Profile+views&amp;color=885100&amp;style=flat-square" alt="Profile views" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>All time</h3>
 
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-all-en.png" width="100%" alt="Releases 434 · Projects 67 · Telegram posts 296 · Views by post month 354,589" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-en.png" width="100%" alt="Releases 434 · Projects 67 · Telegram posts 296 · Views by post month 354,589" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-2026-en.png" width="100%" alt="Releases 317 · Projects 57 · Telegram posts 181 · Views by post month 266,842" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-en.png" width="100%" alt="Releases 317 · Projects 57 · Telegram posts 181 · Views by post month 266,842" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-2025-en.png" width="100%" alt="Releases 117 · Projects 25 · Telegram posts 115 · Views by post month 87,747" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-en.png" width="100%" alt="Releases 117 · Projects 25 · Telegram posts 115 · Views by post month 87,747" />
 </details>
 
 <sub>Last complete reading</sub>
@@ -109,7 +109,7 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Date</th><th width="35%">Project</th><th width="25%">Version</th><th width="20%">Platform</th></tr>
-  <tr><td>28 Dec 2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://spigotmc.ru/resources/hantifarmkills-zaschita-statistiki-ubijstv-ot-farma-povtornyx-ubijstv.6163/"><code>v1.2</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>28 Dec 2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>28 Dec 2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27 Dec 2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>

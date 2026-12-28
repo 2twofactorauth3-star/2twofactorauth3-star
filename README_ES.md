@@ -14,21 +14,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/overview-es.png" width="100%" alt="Descargas 15 942+ · Visualizaciones ≈474 341 · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/overview-es.png" width="100%" alt="Descargas 15 945+ · Visualizaciones ≈474 341 · ★ 4,9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/2twofactorauth3-star?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Publicación más vista</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>Todo el período</h3>
 
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-all-es.png" width="100%" alt="Lanzamientos 434 · Proyectos 67 · Publicaciones en Telegram 296 · Vistas por mes de publicación 354 589" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-all-es.png" width="100%" alt="Lanzamientos 434 · Proyectos 67 · Publicaciones en Telegram 296 · Vistas por mes de publicación 354 589" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-2026-es.png" width="100%" alt="Lanzamientos 317 · Proyectos 57 · Publicaciones en Telegram 181 · Vistas por mes de publicación 266 842" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2026-es.png" width="100%" alt="Lanzamientos 317 · Proyectos 57 · Publicaciones en Telegram 181 · Vistas por mes de publicación 266 842" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/65eef3c9a0d084f22dfde4f94ce866af317f289a/data/recap-2025-es.png" width="100%" alt="Lanzamientos 117 · Proyectos 25 · Publicaciones en Telegram 115 · Vistas por mes de publicación 87 747" />
+<img src="https://raw.githubusercontent.com/2twofactorauth3-star/profile-stats/21add4d7fd3cad6e0fbecaa9ebbacbc2bd7436b0/data/recap-2025-es.png" width="100%" alt="Lanzamientos 117 · Proyectos 25 · Publicaciones en Telegram 115 · Vistas por mes de publicación 87 747" />
 </details>
 
 <sub>Última medición completa</sub>
@@ -104,7 +104,7 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Fecha</th><th width="35%">Proyecto</th><th width="25%">Versión</th><th width="20%">Plataforma</th></tr>
-  <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://spigotmc.ru/resources/hantifarmkills-zaschita-statistiki-ubijstv-ot-farma-povtornyx-ubijstv.6163/"><code>v1.2</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/2twofactorauth3-star/WinRustPlus/releases/tag/v1.0.0"><code>v1.0.0</code></a></td><td>GitHub</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
   <tr><td>27/12/2026</td><td><strong>ToolVisuals</strong></td><td><a href="https://github.com/2twofactorauth3-star/ToolVisuals/releases/tag/1.4.44"><code>1.4.44</code></a></td><td>GitHub</td></tr>
