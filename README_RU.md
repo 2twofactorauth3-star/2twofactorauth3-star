@@ -24,22 +24,24 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/overview-ru.png" width="100%" alt="Скачивания 16 011+ · Просмотры · оценка ≈821 687 · Счётчики площадок · Telegram 354 644, SpigotMC.ru 120 072 · По скачиваниям 3,5% · Modrinth ≈134 514, SpigotMC.org ≈184 771, GitHub ≈27 686 · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/overview-ru.png" width="100%" alt="Скачивания 16 013+ · Просмотры · оценка ≈960 747 · Счётчики площадок · Telegram 354 875, SpigotMC.ru 120 072 · По скачиваниям 2,5% · Modrinth ≈188 320, SpigotMC.org ≈258 680, GitHub ≈38 800 · ★ 4,9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>За всё время</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/recap-all-ru.png" width="100%" alt="Релизы 439 · Проекты 67 · Посты Telegram 296 · Просмотры постов 354 644" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-all-ru.png" width="100%" alt="Релизы 439 · Проекты 67 · Посты Telegram 297 · Просмотры постов 354 875" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/recap-2026-ru.png" width="100%" alt="Релизы 322 · Проекты 57 · Посты Telegram 181 · Просмотры постов 266 897" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2026-ru.png" width="100%" alt="Релизы 322 · Проекты 57 · Посты Telegram 182 · Просмотры постов 267 029" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 846" />
 </details>
+
+<sub>Последний полный замер</sub>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8" alt="Последние оценки" /></th></tr>

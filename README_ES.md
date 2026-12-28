@@ -22,22 +22,24 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/overview-es.png" width="100%" alt="Descargas 16 011+ · Vistas estimadas ≈821 687 · Contadores públicos · Telegram 354 644, SpigotMC.ru 120 072 · Por descargas 3,5% · Modrinth ≈134 514, SpigotMC.org ≈184 771, GitHub ≈27 686 · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/overview-es.png" width="100%" alt="Descargas 16 013+ · Vistas estimadas ≈960 747 · Contadores públicos · Telegram 354 875, SpigotMC.ru 120 072 · Por descargas 2,5% · Modrinth ≈188 320, SpigotMC.org ≈258 680, GitHub ≈38 800 · ★ 4,9/5" />
 <p align="center"><sub><a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://t.me/hplugin/601">Publicación más vista</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Visitas+al+perfil&amp;color=885100&amp;style=flat-square" alt="Visitas al perfil" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>Todo el período</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/recap-all-es.png" width="100%" alt="Lanzamientos 439 · Proyectos 67 · Publicaciones en Telegram 296 · Vistas por mes de publicación 354 644" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-all-es.png" width="100%" alt="Lanzamientos 439 · Proyectos 67 · Publicaciones en Telegram 297 · Vistas por mes de publicación 354 875" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/recap-2026-es.png" width="100%" alt="Lanzamientos 322 · Proyectos 57 · Publicaciones en Telegram 181 · Vistas por mes de publicación 266 897" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2026-es.png" width="100%" alt="Lanzamientos 322 · Proyectos 57 · Publicaciones en Telegram 182 · Vistas por mes de publicación 267 029" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/6b9cef18a4878ebb012973fd4d6285540ee2b7db/data/recap-2025-es.png" width="100%" alt="Lanzamientos 117 · Proyectos 25 · Publicaciones en Telegram 115 · Vistas por mes de publicación 87 747" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/4f5bb95f419e97b59c9db8a67cf699202a418197/data/recap-2025-es.png" width="100%" alt="Lanzamientos 117 · Proyectos 25 · Publicaciones en Telegram 115 · Vistas por mes de publicación 87 846" />
 </details>
+
+<sub>Última medición completa</sub>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=%C3%9Altimas+valoraciones" alt="Últimas valoraciones" /></th></tr>
