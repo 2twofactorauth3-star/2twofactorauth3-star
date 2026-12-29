@@ -20,22 +20,24 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/overview-ar.png" width="100%" alt="التنزيلات 16,047+ · SpigotMC.org 6,473 (+18) · Modrinth 4,711 (+17) · SpigotMC.ru 3,869 (+3) · GitHub 989 (+89) · BuiltByBit 5 (—) · المشاهدات التقديرية 881,721 (+5,830) · عدادات المنصات · Telegram 355,154 (+790), SpigotMC.ru 120,680 (+1,206), BuiltByBit 120 (—) · حسب التنزيلات · SpigotMC.org 215,767 (+567), Modrinth 157,033 (+500), GitHub 32,967 (+2,767) · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/overview-ar.png" width="100%" alt="التنزيلات 16,076+ · SpigotMC.org 6,473 (—) · Modrinth 4,735 (+24) · SpigotMC.ru 3,872 (+3) · GitHub 991 (+2) · BuiltByBit 5 (—) · المشاهدات التقديرية 883,590 (+1,869) · عدادات المنصات · Telegram 355,549 (+395), SpigotMC.ru 121,288 (+608), BuiltByBit 120 (—) · حسب التنزيلات · SpigotMC.org 215,767 (+0), Modrinth 157,833 (+800), GitHub 33,033 (+66) · ★ 4.9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">المنشور الأكثر مشاهدة</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81+%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A&amp;color=885100&amp;style=flat-square" alt="مشاهدات الملف الشخصي" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3 dir="rtl">كل الفترات</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-all-ar.png" width="100%" alt="الإصدارات 442 · المشاريع 68 · منشورات Telegram 297 · المشاهدات حسب شهر النشر 355,154" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-all-ar.png" width="100%" alt="الإصدارات 445 · المشاريع 69 · منشورات Telegram 297 · المشاهدات حسب شهر النشر 355,549" />
 
 <details><summary dir="rtl"><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-2026-ar.png" width="100%" alt="الإصدارات 325 · المشاريع 58 · منشورات Telegram 182 · المشاهدات حسب شهر النشر 267,308" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-2026-ar.png" width="100%" alt="الإصدارات 328 · المشاريع 59 · منشورات Telegram 182 · المشاهدات حسب شهر النشر 267,703" />
 </details>
 
 <details><summary dir="rtl"><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-2025-ar.png" width="100%" alt="الإصدارات 117 · المشاريع 25 · منشورات Telegram 115 · المشاهدات حسب شهر النشر 87,846" />
 </details>
+
+<sub>آخر إحصاء كامل</sub>
 
 <table align="center">
   <tr><th colspan="2">أحدث التقييمات</th></tr>
@@ -108,11 +110,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">التاريخ</th><th width="35%">المشروع</th><th width="25%">الإصدار</th><th width="20%">المنصة</th></tr>
+  <tr><td>29/12/2026</td><td><strong>hAntiRelog</strong></td><td><a href="https://spigotmc.ru/resources/hantirelog-optimizirovannyj-gibkij-i-kastomiziruemyj-plagin-na-pvp-rezhim.5799/"><code>v1.4</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>29/12/2026</td><td><strong>hPvPFFAAddon</strong></td><td><a href="https://spigotmc.ru/resources/hpvpffaaddon-dopolnenie-k-plaginu-hpvp-na-ffa-areny.6352/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>29/12/2026</td><td><strong>hSeller</strong></td><td><a href="https://spigotmc.ru/resources/hseller-plagin-na-mnogofunkcionalnogo-skupschika.5623/"><code>v2.2</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>28/12/2026</td><td><strong>hPillars</strong></td><td><a href="https://spigotmc.ru/resources/hpillars-gibkij-i-kastomiziruemyj-plagin-na-ivent-stolby.6350/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>28/12/2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/"><code>v2.3.3</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>28/12/2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
-  <tr><td>28/12/2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>27/12/2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
 </table>
 <!-- /releases -->
 

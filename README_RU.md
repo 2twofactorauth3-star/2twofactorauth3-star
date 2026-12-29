@@ -24,22 +24,24 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/overview-ru.png" width="100%" alt="Скачивания 16 047+ · SpigotMC.org 6 473 (+18) · Modrinth 4 711 (+17) · SpigotMC.ru 3 869 (+3) · GitHub 989 (+89) · BuiltByBit 5 (—) · Просмотры · оценка 881 721 (+5 830) · Счётчики площадок · Telegram 355 154 (+790), SpigotMC.ru 120 680 (+1 206), BuiltByBit 120 (—) · По скачиваниям · SpigotMC.org 215 767 (+567), Modrinth 157 033 (+500), GitHub 32 967 (+2 767) · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/overview-ru.png" width="100%" alt="Скачивания 16 076+ · SpigotMC.org 6 473 (—) · Modrinth 4 735 (+24) · SpigotMC.ru 3 872 (+3) · GitHub 991 (+2) · BuiltByBit 5 (—) · Просмотры · оценка 883 590 (+1 869) · Счётчики площадок · Telegram 355 549 (+395), SpigotMC.ru 121 288 (+608), BuiltByBit 120 (—) · По скачиваниям · SpigotMC.org 215 767 (+0), Modrinth 157 833 (+800), GitHub 33 033 (+66) · ★ 4,9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>За всё время</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-all-ru.png" width="100%" alt="Релизы 442 · Проекты 68 · Посты Telegram 297 · Просмотры постов 355 154" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-all-ru.png" width="100%" alt="Релизы 445 · Проекты 69 · Посты Telegram 297 · Просмотры постов 355 549" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-2026-ru.png" width="100%" alt="Релизы 325 · Проекты 58 · Посты Telegram 182 · Просмотры постов 267 308" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-2026-ru.png" width="100%" alt="Релизы 328 · Проекты 59 · Посты Telegram 182 · Просмотры постов 267 703" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/190b27a6fc8dd682aef6ab8aa854cefa6451162c/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 846" />
 </details>
+
+<sub>Последний полный замер</sub>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8" alt="Последние оценки" /></th></tr>
@@ -112,11 +114,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Дата</th><th width="35%">Проект</th><th width="25%">Версия</th><th width="20%">Площадка</th></tr>
+  <tr><td>29.12.2026</td><td><strong>hAntiRelog</strong></td><td><a href="https://spigotmc.ru/resources/hantirelog-optimizirovannyj-gibkij-i-kastomiziruemyj-plagin-na-pvp-rezhim.5799/"><code>v1.4</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>29.12.2026</td><td><strong>hPvPFFAAddon</strong></td><td><a href="https://spigotmc.ru/resources/hpvpffaaddon-dopolnenie-k-plaginu-hpvp-na-ffa-areny.6352/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
+  <tr><td>29.12.2026</td><td><strong>hSeller</strong></td><td><a href="https://spigotmc.ru/resources/hseller-plagin-na-mnogofunkcionalnogo-skupschika.5623/"><code>v2.2</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>28.12.2026</td><td><strong>hPillars</strong></td><td><a href="https://spigotmc.ru/resources/hpillars-gibkij-i-kastomiziruemyj-plagin-na-ivent-stolby.6350/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>28.12.2026</td><td><strong>WorldGuardFork</strong></td><td><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/"><code>v2.3.3</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>28.12.2026</td><td><strong>WinRustPlus</strong></td><td><a href="https://github.com/hPlugin/WinRustPlus/releases/tag/v1.3.0"><code>v1.3.0</code></a></td><td>GitHub</td></tr>
-  <tr><td>28.12.2026</td><td><strong>hAntiFarmKills</strong></td><td><a href="https://www.spigotmc.org/resources/hantifarmkills-protects-kill-stats-from-farming-repeat-kills.142106/"><code>v1.2</code></a></td><td>SpigotMC.org</td></tr>
-  <tr><td>27.12.2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.5"><code>v1.3.0-beta.5</code></a></td><td>GitHub</td></tr>
 </table>
 <!-- /releases -->
 
