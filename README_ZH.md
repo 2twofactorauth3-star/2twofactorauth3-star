@@ -20,31 +20,29 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/overview-zh.png" width="100%" alt="下载量 16,076+ · SpigotMC.org 6,473 (—) · Modrinth 4,735 (+24) · SpigotMC.ru 3,872 (+3) · GitHub 991 (+2) · BuiltByBit 5 (—) · 预估浏览量 883,590 (+1,869) · 平台数据 · Telegram 355,549 (+395), SpigotMC.ru 121,288 (+608), BuiltByBit 120 (—) · 按下载量 · SpigotMC.org 215,767 (+0), Modrinth 157,833 (+800), GitHub 33,033 (+66) · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/overview-zh.png" width="100%" alt="下载量 15,994+ · SpigotMC.org 6,356 (−117) · Modrinth 4,764 (+53) · SpigotMC.ru 3,874 (+5) · GitHub 995 (+6) · BuiltByBit 5 (—) · 预估浏览量 881,708 (−13) · 平台数据 · Telegram 355,930 (+776), SpigotMC.ru 121,824 (+1,144), BuiltByBit 120 (—) · 按下载量 · SpigotMC.org 211,867 (−3,900), Modrinth 158,800 (+1,767), GitHub 33,167 (+200) · ★ 4.9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-all-zh.png" width="100%" alt="发布版本 445 · 项目 69 · Telegram 帖子 297 · 按发帖月份统计浏览量 355,549" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-all-zh.png" width="100%" alt="发布版本 446 · 项目 69 · Telegram 帖子 298 · 按发帖月份统计浏览量 355,930" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-2026-zh.png" width="100%" alt="发布版本 328 · 项目 59 · Telegram 帖子 182 · 按发帖月份统计浏览量 267,703" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-2026-zh.png" width="100%" alt="发布版本 329 · 项目 59 · Telegram 帖子 183 · 按发帖月份统计浏览量 268,084" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/b0d9811f8543422c8e0b254755977852bcbe5f50/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,846" />
 </details>
-
-<sub>上次完整统计</sub>
 
 <table align="center">
   <tr><th colspan="2">最新评分</th></tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <strong><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/#review-657984-1632755">WorldGuardFork</a></strong> · ⭐ <strong>5/5</strong><br />
-      <sub>AllFiRE0 · SpigotMC.org · 2026年12月28日</sub><p dir="auto">Cool fork!<br />I hope the plugin will be updated and won&#x27;t carry over bugs from WG<br />Please add the ability to output messages to different text windows,…</p><details><summary>阅读全文</summary><p dir="auto">for example by default it&#x27;s text in chat,<br />&quot;key: actionbar! &amp;ftext&quot; text in the actionbar,<br />&quot;key: title! &amp;ftitle text\n&amp;fsubtitle text&quot;<br />Also, a configurable delay for the deny-message to prevent spam when trying to break someone else&#x27;s block and the like<br />Thanks!</p></details>
+      <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-633387-1875569">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
+      <sub>Klavshan · SpigotMC.org · 2026年12月29日</sub><p dir="auto">The author is a god, the author is awesome, I shook the author&#x27;s hand, the author made a good plugin, the author is great, I love the author, I&#x27;m a fan of the author ❤️❤️❤️❤️❤️</p>
     </td>
     <td width="50%" align="center" valign="top">
       <strong><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/#review-656422-2355141">hAirdrops</a></strong> · ⭐ <strong>5/5</strong><br />
@@ -110,11 +108,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">日期</th><th width="35%">项目</th><th width="25%">版本</th><th width="20%">平台</th></tr>
+  <tr><td>2026年12月29日</td><td><strong>hAirdrops</strong></td><td><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/"><code>v4.1.9</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hAntiRelog</strong></td><td><a href="https://spigotmc.ru/resources/hantirelog-optimizirovannyj-gibkij-i-kastomiziruemyj-plagin-na-pvp-rezhim.5799/"><code>v1.4</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hPvPFFAAddon</strong></td><td><a href="https://spigotmc.ru/resources/hpvpffaaddon-dopolnenie-k-plaginu-hpvp-na-ffa-areny.6352/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hSeller</strong></td><td><a href="https://spigotmc.ru/resources/hseller-plagin-na-mnogofunkcionalnogo-skupschika.5623/"><code>v2.2</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>2026年12月28日</td><td><strong>hPillars</strong></td><td><a href="https://spigotmc.ru/resources/hpillars-gibkij-i-kastomiziruemyj-plagin-na-ivent-stolby.6350/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
-  <tr><td>2026年12月28日</td><td><strong>WorldGuardFork</strong></td><td><a href="https://www.spigotmc.org/resources/worldguardfork-paper-folia-recommended-for-every-modern-server.139462/"><code>v2.3.3</code></a></td><td>SpigotMC.org</td></tr>
 </table>
 <!-- /releases -->
 
