@@ -20,21 +20,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/overview-zh.png" width="100%" alt="下载量 15,994+ · SpigotMC.org 6,356 (−117) · Modrinth 4,764 (+53) · SpigotMC.ru 3,874 (+5) · GitHub 995 (+6) · BuiltByBit 5 (—) · 预估浏览量 881,708 (−13) · 平台数据 · Telegram 355,930 (+776), SpigotMC.ru 121,824 (+1,144), BuiltByBit 120 (—) · 按下载量 · SpigotMC.org 211,867 (−3,900), Modrinth 158,800 (+1,767), GitHub 33,167 (+200) · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/overview-zh.png" width="100%" alt="下载量 16,067+ · SpigotMC.org 6,368 (+12) · Modrinth 4,774 (+10) · SpigotMC.ru 3,882 (+8) · GitHub 1,038 (+43) · BuiltByBit 5 (—) · 预估浏览量 884,587 (+2,879) · 平台数据 · Telegram 356,142 (+212), SpigotMC.ru 122,325 (+501), BuiltByBit 120 (—) · 按下载量 · SpigotMC.org 212,267 (+400), Modrinth 159,133 (+333), GitHub 34,600 (+1,433) · ★ 4.9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-all-zh.png" width="100%" alt="发布版本 446 · 项目 69 · Telegram 帖子 298 · 按发帖月份统计浏览量 355,930" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-all-zh.png" width="100%" alt="发布版本 447 · 项目 69 · Telegram 帖子 298 · 按发帖月份统计浏览量 356,142" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-2026-zh.png" width="100%" alt="发布版本 329 · 项目 59 · Telegram 帖子 183 · 按发帖月份统计浏览量 268,084" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2026-zh.png" width="100%" alt="发布版本 330 · 项目 59 · Telegram 帖子 183 · 按发帖月份统计浏览量 268,288" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,854" />
 </details>
 
 <table align="center">
@@ -108,11 +108,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">日期</th><th width="35%">项目</th><th width="25%">版本</th><th width="20%">平台</th></tr>
+  <tr><td>2026年12月30日</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.6"><code>v1.3.0-beta.6</code></a></td><td>GitHub</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hAirdrops</strong></td><td><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/"><code>v4.1.9</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hAntiRelog</strong></td><td><a href="https://spigotmc.ru/resources/hantirelog-optimizirovannyj-gibkij-i-kastomiziruemyj-plagin-na-pvp-rezhim.5799/"><code>v1.4</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hPvPFFAAddon</strong></td><td><a href="https://spigotmc.ru/resources/hpvpffaaddon-dopolnenie-k-plaginu-hpvp-na-ffa-areny.6352/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>2026年12月29日</td><td><strong>hSeller</strong></td><td><a href="https://spigotmc.ru/resources/hseller-plagin-na-mnogofunkcionalnogo-skupschika.5623/"><code>v2.2</code></a></td><td>SpigotMC.ru</td></tr>
-  <tr><td>2026年12月28日</td><td><strong>hPillars</strong></td><td><a href="https://spigotmc.ru/resources/hpillars-gibkij-i-kastomiziruemyj-plagin-na-ivent-stolby.6350/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 

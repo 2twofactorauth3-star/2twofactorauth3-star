@@ -24,21 +24,21 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/overview-ru.png" width="100%" alt="Скачивания 15 994+ · SpigotMC.org 6 356 (−117) · Modrinth 4 764 (+53) · SpigotMC.ru 3 874 (+5) · GitHub 995 (+6) · BuiltByBit 5 (—) · Просмотры · оценка 881 708 (−13) · Счётчики площадок · Telegram 355 930 (+776), SpigotMC.ru 121 824 (+1 144), BuiltByBit 120 (—) · По скачиваниям · SpigotMC.org 211 867 (−3 900), Modrinth 158 800 (+1 767), GitHub 33 167 (+200) · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/overview-ru.png" width="100%" alt="Скачивания 16 067+ · SpigotMC.org 6 368 (+12) · Modrinth 4 774 (+10) · SpigotMC.ru 3 882 (+8) · GitHub 1 038 (+43) · BuiltByBit 5 (—) · Просмотры · оценка 884 587 (+2 879) · Счётчики площадок · Telegram 356 142 (+212), SpigotMC.ru 122 325 (+501), BuiltByBit 120 (—) · По скачиваниям · SpigotMC.org 212 267 (+400), Modrinth 159 133 (+333), GitHub 34 600 (+1 433) · ★ 4,9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">Самый популярный пост</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B+%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&amp;color=885100&amp;style=flat-square" alt="Просмотры профиля" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>За всё время</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-all-ru.png" width="100%" alt="Релизы 446 · Проекты 69 · Посты Telegram 298 · Просмотры постов 355 930" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-all-ru.png" width="100%" alt="Релизы 447 · Проекты 69 · Посты Telegram 298 · Просмотры постов 356 142" />
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-2026-ru.png" width="100%" alt="Релизы 329 · Проекты 59 · Посты Telegram 183 · Просмотры постов 268 084" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2026-ru.png" width="100%" alt="Релизы 330 · Проекты 59 · Посты Telegram 183 · Просмотры постов 268 288" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/aaafb00d807d1bc6d515b73fb0fe50497ec366a4/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 846" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2025-ru.png" width="100%" alt="Релизы 117 · Проекты 25 · Посты Telegram 115 · Просмотры постов 87 854" />
 </details>
 
 <table align="center">
@@ -112,11 +112,11 @@
 <!-- releases -->
 <table>
   <tr><th width="20%">Дата</th><th width="35%">Проект</th><th width="25%">Версия</th><th width="20%">Площадка</th></tr>
+  <tr><td>30.12.2026</td><td><strong>ToolRiseVPN Client</strong></td><td><a href="https://github.com/hPlugin/ToolRiseVPN-Client/releases/tag/v1.3.0-beta.6"><code>v1.3.0-beta.6</code></a></td><td>GitHub</td></tr>
   <tr><td>29.12.2026</td><td><strong>hAirdrops</strong></td><td><a href="https://www.spigotmc.org/resources/%E2%AD%90-hairdrops-%E2%AD%90-1-21-folia-papi-nexo-oraxen-itemsadder-mythicmobs-and-more-support.134118/"><code>v4.1.9</code></a></td><td>SpigotMC.org</td></tr>
   <tr><td>29.12.2026</td><td><strong>hAntiRelog</strong></td><td><a href="https://spigotmc.ru/resources/hantirelog-optimizirovannyj-gibkij-i-kastomiziruemyj-plagin-na-pvp-rezhim.5799/"><code>v1.4</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>29.12.2026</td><td><strong>hPvPFFAAddon</strong></td><td><a href="https://spigotmc.ru/resources/hpvpffaaddon-dopolnenie-k-plaginu-hpvp-na-ffa-areny.6352/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
   <tr><td>29.12.2026</td><td><strong>hSeller</strong></td><td><a href="https://spigotmc.ru/resources/hseller-plagin-na-mnogofunkcionalnogo-skupschika.5623/"><code>v2.2</code></a></td><td>SpigotMC.ru</td></tr>
-  <tr><td>28.12.2026</td><td><strong>hPillars</strong></td><td><a href="https://spigotmc.ru/resources/hpillars-gibkij-i-kastomiziruemyj-plagin-na-ivent-stolby.6350/"><code>v1.0</code></a></td><td>SpigotMC.ru</td></tr>
 </table>
 <!-- /releases -->
 
