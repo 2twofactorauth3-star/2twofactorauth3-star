@@ -20,22 +20,28 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/overview-zh.png" width="100%" alt="下载量 16,067+ · SpigotMC.org 6,368 (+12) · Modrinth 4,774 (+10) · SpigotMC.ru 3,882 (+8) · GitHub 1,038 (+43) · BuiltByBit 5 (—) · 预估浏览量 884,587 (+2,879) · 平台数据 · Telegram 356,142 (+212), SpigotMC.ru 122,325 (+501), BuiltByBit 120 (—) · 按下载量 · SpigotMC.org 212,267 (+400), Modrinth 159,133 (+333), GitHub 34,600 (+1,433) · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/overview-zh.png" width="100%" alt="下载量 16,098+ · SpigotMC.org 6,368 (—) · Modrinth 4,801 (+27) · SpigotMC.ru 3,885 (+3) · GitHub 1,039 (+1) · BuiltByBit 5 (—) · 预估浏览量 886,429 (+1,842) · 平台数据 · Telegram 356,510 (+368), SpigotMC.ru 122,866 (+541), BuiltByBit 120 (—) · 按下载量 · SpigotMC.org 212,267 (+0), Modrinth 160,033 (+900), GitHub 34,633 (+33) · ★ 4.9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">浏览量最高的帖子</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%E6%B5%8F%E8%A7%88%E9%87%8F&amp;color=885100&amp;style=flat-square" alt="个人主页浏览量" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>全部时间</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-all-zh.png" width="100%" alt="发布版本 447 · 项目 69 · Telegram 帖子 298 · 按发帖月份统计浏览量 356,142" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-all-zh.png" width="100%" alt="发布版本 447 · 项目 69 · Telegram 帖子 299 · 按发帖月份统计浏览量 356,510" />
+
+<details><summary><strong>2027</strong></summary>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2027-zh.png" width="100%" alt="发布版本 0 · 项目 0 · Telegram 帖子 0 · 按发帖月份统计浏览量 0" />
+</details>
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2026-zh.png" width="100%" alt="发布版本 330 · 项目 59 · Telegram 帖子 183 · 按发帖月份统计浏览量 268,288" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2026-zh.png" width="100%" alt="发布版本 330 · 项目 59 · Telegram 帖子 184 · 按发帖月份统计浏览量 268,656" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,854" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2025-zh.png" width="100%" alt="发布版本 117 · 项目 25 · Telegram 帖子 115 · 按发帖月份统计浏览量 87,854" />
 </details>
+
+<sub>上次完整统计</sub>
 
 <table align="center">
   <tr><th colspan="2">最新评分</th></tr>

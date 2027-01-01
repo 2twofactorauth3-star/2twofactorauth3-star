@@ -22,22 +22,28 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/overview-fr.png" width="100%" alt="Téléchargements 16 067+ · SpigotMC.org 6 368 (+12) · Modrinth 4 774 (+10) · SpigotMC.ru 3 882 (+8) · GitHub 1 038 (+43) · BuiltByBit 5 (—) · Vues estimées 884 587 (+2 879) · Compteurs publics · Telegram 356 142 (+212), SpigotMC.ru 122 325 (+501), BuiltByBit 120 (—) · Selon les téléchargements · SpigotMC.org 212 267 (+400), Modrinth 159 133 (+333), GitHub 34 600 (+1 433) · ★ 4,9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/overview-fr.png" width="100%" alt="Téléchargements 16 098+ · SpigotMC.org 6 368 (—) · Modrinth 4 801 (+27) · SpigotMC.ru 3 885 (+3) · GitHub 1 039 (+1) · BuiltByBit 5 (—) · Vues estimées 886 429 (+1 842) · Compteurs publics · Telegram 356 510 (+368), SpigotMC.ru 122 866 (+541), BuiltByBit 120 (—) · Selon les téléchargements · SpigotMC.org 212 267 (+0), Modrinth 160 033 (+900), GitHub 34 633 (+33) · ★ 4,9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">Publication la plus vue</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Vues+du+profil&amp;color=885100&amp;style=flat-square" alt="Vues du profil" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>Depuis le début</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-all-fr.png" width="100%" alt="Versions publiées 447 · Projets 69 · Publications Telegram 298 · Vues par mois de publication 356 142" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-all-fr.png" width="100%" alt="Versions publiées 447 · Projets 69 · Publications Telegram 299 · Vues par mois de publication 356 510" />
+
+<details><summary><strong>2027</strong></summary>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2027-fr.png" width="100%" alt="Versions publiées 0 · Projets 0 · Publications Telegram 0 · Vues par mois de publication 0" />
+</details>
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2026-fr.png" width="100%" alt="Versions publiées 330 · Projets 59 · Publications Telegram 183 · Vues par mois de publication 268 288" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2026-fr.png" width="100%" alt="Versions publiées 330 · Projets 59 · Publications Telegram 184 · Vues par mois de publication 268 656" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2025-fr.png" width="100%" alt="Versions publiées 117 · Projets 25 · Publications Telegram 115 · Vues par mois de publication 87 854" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2025-fr.png" width="100%" alt="Versions publiées 117 · Projets 25 · Publications Telegram 115 · Vues par mois de publication 87 854" />
 </details>
+
+<sub>Dernier relevé complet</sub>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=Derniers+avis" alt="Derniers avis" /></th></tr>

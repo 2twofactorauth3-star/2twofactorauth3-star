@@ -24,22 +24,28 @@
 </p>
 
 <!-- metrics -->
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/overview-en.png" width="100%" alt="Downloads 16,067+ · SpigotMC.org 6,368 (+12) · Modrinth 4,774 (+10) · SpigotMC.ru 3,882 (+8) · GitHub 1,038 (+43) · BuiltByBit 5 (—) · Estimated views 884,587 (+2,879) · Public counters · Telegram 356,142 (+212), SpigotMC.ru 122,325 (+501), BuiltByBit 120 (—) · From downloads · SpigotMC.org 212,267 (+400), Modrinth 159,133 (+333), GitHub 34,600 (+1,433) · ★ 4.9/5" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/overview-en.png" width="100%" alt="Downloads 16,098+ · SpigotMC.org 6,368 (—) · Modrinth 4,801 (+27) · SpigotMC.ru 3,885 (+3) · GitHub 1,039 (+1) · BuiltByBit 5 (—) · Estimated views 886,429 (+1,842) · Public counters · Telegram 356,510 (+368), SpigotMC.ru 122,866 (+541), BuiltByBit 120 (—) · From downloads · SpigotMC.org 212,267 (+0), Modrinth 160,033 (+900), GitHub 34,633 (+33) · ★ 4.9/5" />
 <p align="center"><sub><a href="https://www.spigotmc.org/resources/authors/dsad12d.2078385/">SpigotMC.org</a> · <a href="https://modrinth.com/user/He3HaukaX">Modrinth</a> · <a href="https://spigotmc.ru/resources/authors/he3haukax.64362/">SpigotMC.ru</a> · <a href="https://github.com/hPlugin?tab=repositories">GitHub</a> · <a href="https://builtbybit.com/creators/he3haukax.586493/">BuiltByBit</a> · <a href="https://t.me/hplugin/601">Most viewed post</a></sub>　<img src="https://komarev.com/ghpvc/?username=2twofactorauth3-star&amp;label=Profile+views&amp;color=885100&amp;style=flat-square" alt="Profile views" /></p>
 <!-- /metrics -->
 
 <!-- graph -->
 <h3>All time</h3>
 
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-all-en.png" width="100%" alt="Releases 447 · Projects 69 · Telegram posts 298 · Views by post month 356,142" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-all-en.png" width="100%" alt="Releases 447 · Projects 69 · Telegram posts 299 · Views by post month 356,510" />
+
+<details><summary><strong>2027</strong></summary>
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2027-en.png" width="100%" alt="Releases 0 · Projects 0 · Telegram posts 0 · Views by post month 0" />
+</details>
 
 <details><summary><strong>2026</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2026-en.png" width="100%" alt="Releases 330 · Projects 59 · Telegram posts 183 · Views by post month 268,288" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2026-en.png" width="100%" alt="Releases 330 · Projects 59 · Telegram posts 184 · Views by post month 268,656" />
 </details>
 
 <details><summary><strong>2025</strong></summary>
-<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/3a8d43b0728c20d006e60637340fe3fb2d8743fd/data/recap-2025-en.png" width="100%" alt="Releases 117 · Projects 25 · Telegram posts 115 · Views by post month 87,854" />
+<img src="https://raw.githubusercontent.com/hPlugin/profile-stats/bcc2f150bfa7135249e5ec45a05c1d6dec97e619/data/recap-2025-en.png" width="100%" alt="Releases 117 · Projects 25 · Telegram posts 115 · Views by post month 87,854" />
 </details>
+
+<sub>Last complete reading</sub>
 
 <table align="center">
   <tr><th colspan="2"><img src="https://readme-typing-svg.demolab.com?font=Unbounded&amp;weight=700&amp;size=14&amp;duration=1&amp;pause=1000&amp;color=FDBE00&amp;background=202731&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=260&amp;height=32&amp;lines=Latest+ratings" alt="Latest ratings" /></th></tr>
